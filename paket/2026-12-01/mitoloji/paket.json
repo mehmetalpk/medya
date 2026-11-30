@@ -1,0 +1,43 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-01",
+ "hesap": "mitoloji",
+ "hazir": true,
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 113.0,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Was Medusa only a monster? The old storytellers disagreed.",
+   "yt_baslik": "Medusa: Monster or Protector? Greek Myth #shorts",
+   "metin": "Perseus, a mirror shield, and the Gorgon everyone fears. Was Medusa only a monster? Tell us below 👇 AI-generated illustration and voice. #mythology #greekmythology #medusa #perseus #storytime #myths",
+   "yt_etiketler": [
+    "greek mythology",
+    "medusa",
+    "perseus",
+    "myth",
+    "storytime"
+   ]
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 107.1,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Be careful what you wish for: the king who turned everything to gold.",
+   "yt_baslik": "King Midas and the Golden Touch | Greek Myth #shorts",
+   "metin": "King Midas got exactly what he wished for. What would you have wished for? 👇 AI-generated illustration and voice. #mythology #greekmythology #kingmidas #goldentouch #storytime #myths",
+   "yt_etiketler": [
+    "greek mythology",
+    "king midas",
+    "golden touch",
+    "myth",
+    "storytime"
+   ]
+  }
+ ]
+}
