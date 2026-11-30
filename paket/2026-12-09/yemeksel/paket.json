@@ -1,11 +1,11 @@
 {
  "paket_surumu": 2,
- "surum": 1,
- "tarih": "2026-12-01",
+ "surum": 2,
+ "tarih": "2026-12-09",
  "hesap": "yemeksel",
  "hazir": true,
  "seri": "Tek video",
- "not": "Tek video, TikTok yok (IG+YT). 08.12 sonrası boş günler için; 01.12 slotu stoktaki videoyla dolu.",
+ "not": "Kakao çekirdeği bir zamanlar paraydı.",
  "altyazi_v2": true,
  "videolar": [
   {
@@ -27,5 +27,6 @@
    "yapay_zeka": true,
    "tiktok": false
   }
- ]
+ ],
+ "saat": "09:00"
 }
