@@ -1,11 +1,11 @@
 {
  "paket_surumu": 2,
- "surum": 2,
- "tarih": "2026-12-04",
+ "surum": 1,
+ "tarih": "2026-12-01",
  "hesap": "islamik",
  "hazir": true,
  "seri": "Hz. Meryem",
- "not": "Hz. Meryem final: Meryem 22-33.",
+ "not": "Seri devamı: Part 3 (final), Meryem 22-33. Part 1-2 stoktan planlı (02-03.12); bu video 04.12 16:00 slotu içindir (01.12 slotu stoktaki Karun P3 ile dolu).",
  "altyazi_v2": true,
  "videolar": [
   {
@@ -26,6 +26,5 @@
    "sure_sn": 30.9,
    "yapay_zeka": true
   }
- ],
- "saat": "16:00"
+ ]
 }

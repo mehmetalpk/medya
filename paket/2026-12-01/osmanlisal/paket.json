@@ -1,11 +1,11 @@
 {
  "paket_surumu": 2,
- "surum": 2,
- "tarih": "2026-12-03",
+ "surum": 1,
+ "tarih": "2026-12-01",
  "hesap": "osmanlisal",
  "hazir": true,
  "seri": "Kaşıkçı Elması",
- "not": "Kaşıkçı Elması final: 86 karat, 49 pırlanta, Topkapı vitrini.",
+ "not": "Seri devamı: Part 3 (final). Part 1 ve 2 stoktan planlı; bu video 03.12 09:00 slotu içindir (01.12 slotu stoktaki Part 1 ile dolu).",
  "altyazi_v2": true,
  "videolar": [
   {
@@ -26,6 +26,5 @@
    "sure_sn": 25.1,
    "yapay_zeka": true
   }
- ],
- "saat": "09:00"
+ ]
 }

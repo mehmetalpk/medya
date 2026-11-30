@@ -4,19 +4,20 @@
  "tarih": "2026-12-01",
  "hesap": "mitoloji",
  "hazir": true,
+ "bolum": "Medusa + Midas",
  "videolar": [
   {
    "dosya": "M1.mp4",
    "sira": 1,
    "saat": "12:00",
-   "sure_sn": 113.0,
+   "sure_sn": 119.1,
    "yapay_zeka": true,
-   "tiktok_baslik": "Was Medusa only a monster? The old storytellers disagreed.",
-   "yt_baslik": "Medusa: Monster or Protector? Greek Myth #shorts",
-   "metin": "Perseus, a mirror shield, and the Gorgon everyone fears. Was Medusa only a monster? Tell us below 👇 AI-generated illustration and voice. #mythology #greekmythology #medusa #perseus #storytime #myths",
+   "tiktok_baslik": "Medusa: the Gorgon who could not be looked at",
+   "yt_baslik": "Medusa and Perseus: Greek Myth Retold #shorts",
+   "metin": "Perseus, a mirror shield, and the most famous Gorgon of Greek myth. Which version of Medusa do you believe? 👇 #mythology #greekmythology #storytime #mythsofolympus #ancientgreece #legends #medusa",
    "yt_etiketler": [
-    "greek mythology",
     "medusa",
+    "greek mythology",
     "perseus",
     "myth",
     "storytime"
@@ -26,15 +27,15 @@
    "dosya": "M2.mp4",
    "sira": 2,
    "saat": "19:00",
-   "sure_sn": 107.1,
+   "sure_sn": 118.6,
    "yapay_zeka": true,
-   "tiktok_baslik": "Be careful what you wish for: the king who turned everything to gold.",
-   "yt_baslik": "King Midas and the Golden Touch | Greek Myth #shorts",
-   "metin": "King Midas got exactly what he wished for. What would you have wished for? 👇 AI-generated illustration and voice. #mythology #greekmythology #kingmidas #goldentouch #storytime #myths",
+   "tiktok_baslik": "King Midas and the wish that turned to gold",
+   "yt_baslik": "King Midas and the Golden Touch: Greek Myth Retold #shorts",
+   "metin": "One wish, one golden touch, and a river that still glitters. What would you have wished for? 👇 #mythology #greekmythology #storytime #mythsofolympus #ancientgreece #legends #midas",
    "yt_etiketler": [
-    "greek mythology",
-    "king midas",
+    "midas",
     "golden touch",
+    "greek mythology",
     "myth",
     "storytime"
    ]

@@ -1,0 +1,31 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-01",
+ "hesap": "yemeksel",
+ "hazir": true,
+ "seri": "Tek video",
+ "not": "Tek video, TikTok yok (IG+YT). 08.12 sonrası boş günler için; 01.12 slotu stoktaki videoyla dolu.",
+ "altyazi_v2": true,
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "part": 1,
+   "saat": "09:00",
+   "tiktok_baslik": "— (TikTok yok)",
+   "yt_baslik": "Kakao çekirdeği bir zamanlar paraydı: Meksika'da hindi 100 çekirdek #shorts",
+   "metin": "Kakao çekirdeği bir zamanlar paraydı 🍫 Sen çikolatayı sade mi, sütlü mü seversin? 👇 #çikolata #kakao #yemektarihi #ilginçbilgiler #meksika #tarih #keşfet #fyp",
+   "yt_etiketler": [
+    "kakao",
+    "çikolata tarihi",
+    "yemek tarihi",
+    "meksika",
+    "ilginç bilgiler"
+   ],
+   "sure_sn": 23.0,
+   "yapay_zeka": true,
+   "tiktok": false
+  }
+ ]
+}
