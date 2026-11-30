@@ -1,0 +1,65 @@
+{
+  "paket_surumu": 1,
+  "surum": 3,
+  "tarih": "2026-11-30",
+  "hat": "B",
+  "seri": "Veli Başkanının Oy Birliği",
+  "ses": "İrem",
+  "kaynak": "özgün",
+  "stil": "02_kalin_kontur",
+  "hazir": true,
+  "videolar": [
+    {
+      "dosya": "B1.mp4",
+      "part": 1,
+      "saat": "17:00",
+      "sure_sn": 32.0,
+      "tiktok_baslik": "Veli başkanımız tek başına oy birliği yaptı.",
+      "yt_baslik": "Veli başkanımız tek başına oy birliği yaptı. | Veli Başkanının Oy Birliği Part 1 #shorts",
+      "metin": "Veli başkanımız tek başına oy birliği yaptı. Sizin veli grubunuzda da böyle biri var mı? 👇\nPart 1 — devamı 18:00'da 👀\nTakip etmeyi unutma ✅\n#hikaye #komedi #veli #okul #veligrubu #anne #keşfet #fyp",
+      "yt_etiketler": [
+        "veli",
+        "okul",
+        "veli grubu",
+        "komedi",
+        "hikaye",
+        "anne"
+      ]
+    },
+    {
+      "dosya": "B2.mp4",
+      "part": 2,
+      "saat": "18:00",
+      "sure_sn": 37.8,
+      "tiktok_baslik": "Veli başkanını kendi tüzüğüyle oylamaya soktum.",
+      "yt_baslik": "Veli başkanını kendi tüzüğüyle oylamaya soktum. | Veli Başkanının Oy Birliği Part 2 #shorts",
+      "metin": "Veli başkanını kendi tüzüğüyle oylamaya soktum. Sence tüzüğü okumak doğru hamle miydi? 👇\nPart 2 — FİNAL 22:00'da 👀\nTakip etmeyi unutma ✅\n#hikaye #komedi #veli #okul #veligrubu #anne #keşfet #fyp",
+      "yt_etiketler": [
+        "veli",
+        "okul",
+        "veli grubu",
+        "komedi",
+        "hikaye",
+        "anne"
+      ]
+    },
+    {
+      "dosya": "B3.mp4",
+      "part": 3,
+      "saat": "22:00",
+      "sure_sn": 34.2,
+      "tiktok_baslik": "Veli başkanımız kendi tüzüğüyle başkanlıktan düştü.",
+      "yt_baslik": "Veli başkanımız kendi tüzüğüyle başkanlıktan düştü. | Veli Başkanının Oy Birliği Part 3 #shorts",
+      "metin": "Veli başkanımız kendi tüzüğüyle başkanlıktan düştü. Sizin veli grubunuzda da böyle bir başkan var mı? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\nBaşından geçen bir olay mı var? DM'den ya da yorumlara yaz, bir sonraki seride çizelim 🎬\n#hikaye #komedi #veli #okul #veligrubu #anne #keşfet #fyp",
+      "yt_etiketler": [
+        "veli",
+        "okul",
+        "veli grubu",
+        "komedi",
+        "hikaye",
+        "anne"
+      ]
+    }
+  ],
+  "tr_fix": true
+}

@@ -1,0 +1,67 @@
+{
+  "paket_surumu": 1,
+  "surum": 2,
+  "tarih": "2026-12-01",
+  "hat": "A",
+  "seri": "Amcamın Ceviz Ağacı",
+  "ses": "İrem",
+  "kaynak": "özgün",
+  "stil": "02_kalin_kontur",
+  "hazir": true,
+  "tr_fix": true,
+  "altyazi_v2": true,
+  "videolar": [
+    {
+      "dosya": "A1.mp4",
+      "part": 1,
+      "saat": "10:30",
+      "sure_sn": 36.2,
+      "tiktok_baslik": "Amcam dedemin ceviz ağacına fiyat etiketi astı.",
+      "yt_baslik": "Amcam dedemin ceviz ağacına fiyat etiketi astı | Amcamın Ceviz Ağacı Part 1 #shorts",
+      "metin": "Amcam dedemin ceviz ağacına fiyat etiketi astı. Sizce albümdeki fotoğrafın arkasında ne yazıyordu? 👇\n\nPart 1 — devamı 11:30'da 👀\nTakip etmeyi unutma ✅\n\n#hikaye #komedi #amca #miras #köy #ceviz #aile #keşfet",
+      "yt_etiketler": [
+        "ceviz ağacı",
+        "amca",
+        "köy",
+        "komedi",
+        "aile",
+        "hikaye"
+      ]
+    },
+    {
+      "dosya": "A2.mp4",
+      "part": 2,
+      "saat": "11:30",
+      "sure_sn": 37.2,
+      "tiktok_baslik": "Amcamın diktiği ağaç amcamdan yaşlı çıktı.",
+      "yt_baslik": "Amcamın diktiği ağaç amcamdan yaşlı çıktı | Amcamın Ceviz Ağacı Part 2 #shorts",
+      "metin": "Amcamın diktiği ağaç amcamdan yaşlı çıktı. Babaanne ayağa kalkınca ne yapacak, tahmin edin 👇\n\nPart 2 — FİNAL 15:30'da 👀\nTakip etmeyi unutma ✅\n\n#hikaye #komedi #amca #miras #köy #ceviz #aile #keşfet",
+      "yt_etiketler": [
+        "ceviz ağacı",
+        "amca",
+        "fotoğraf",
+        "köy",
+        "komedi",
+        "hikaye"
+      ]
+    },
+    {
+      "dosya": "A3.mp4",
+      "part": 3,
+      "saat": "15:30",
+      "sure_sn": 37.9,
+      "tiktok_baslik": "Amcam kendi kantar defterine bin iki yüz lira borçlandı.",
+      "yt_baslik": "Amcam kendi kantar defterine bin iki yüz lira borçlandı | Amcamın Ceviz Ağacı Part 3 #shorts",
+      "metin": "Amcam kendi kantar defterine bin iki yüz lira borçlandı. Sizin ailede de 'o benim' diyen bir amca var mı? 👇\n\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n\n#hikaye #komedi #amca #miras #köy #ceviz #aile #keşfet\nBaşından geçen bir olay mı var? DM'den ya da yorumlara yaz, bir sonraki seride çizelim 🎬",
+      "yt_etiketler": [
+        "ceviz ağacı",
+        "amca",
+        "baklava",
+        "köy",
+        "komedi",
+        "hikaye"
+      ]
+    }
+  ],
+  "guvenli_bolge": true
+}
