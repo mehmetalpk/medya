@@ -1,0 +1,27 @@
+{
+ "paket_surumu": 2,
+ "surum": 2,
+ "tarih": "2026-12-01",
+ "hesap": "tarih",
+ "hazir": false,
+ "ses": "Tarih",
+ "videolar": [
+  {
+   "dosya": "T3.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 38.5,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In 1518, a woman started dancing and could not stop.",
+   "yt_baslik": "In 1518, a woman started dancing and could not stop | The Dancing Plague #shorts",
+   "metin": "In 1518, a woman started dancing in the street and could not stop. Historians still disagree on why. What do you think caused it? 👇 #history #historyfacts #dancingplague #strasbourg #1518 #mystery #historymystery",
+   "yt_etiketler": [
+    "dancing plague",
+    "1518",
+    "Strasbourg",
+    "history",
+    "mystery"
+   ]
+  }
+ ]
+}

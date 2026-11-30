@@ -1,0 +1,240 @@
+{
+ "hook": "One road|circles this|whole country",
+ "handle": "@geoshortsdaily",
+ "audio": "audio/g3.mp3",
+ "align": "audio/g3.align.json",
+ "tail": 0.5,
+ "scenes": [
+  {
+   "hl_fade": true,
+   "from_word": 0,
+   "view": {
+    "from": [
+     60,
+     10,
+     3.0
+    ],
+    "to": [
+     168,
+     -0.55,
+     5.5
+    ]
+   },
+   "zoom_t": 3.0
+  },
+  {
+   "from_phrase": "It is Nauru",
+   "view": {
+    "from": [
+     168,
+     -0.55,
+     5.5
+    ],
+    "to": [
+     166.93,
+     -0.52,
+     22
+    ]
+   },
+   "points": [
+    {
+     "name": "Nauru",
+     "ll": [
+      166.93,
+      -0.52
+     ],
+     "at": 0.6
+    }
+   ],
+   "zoom_t": 2.5,
+   "inset": {
+    "name": "Nauru",
+    "ll": [
+     166.93,
+     -0.52
+    ],
+    "scale": 3000,
+    "city": {
+     "name": "Yaren",
+     "ll": [
+      166.9209,
+      -0.5477
+     ],
+     "dy": 70,
+     "dx": 0
+    },
+    "at": 1.4
+   }
+  },
+  {
+   "from_phrase": "The island covers",
+   "view": {
+    "from": [
+     166.93,
+     -0.52,
+     22
+    ],
+    "to": [
+     166.93,
+     -0.52,
+     26
+    ]
+   },
+   "points": [
+    {
+     "ll": [
+      166.93,
+      -0.52
+     ],
+     "at": 0.0
+    }
+   ],
+   "stat": {
+    "big": "21 km²",
+    "small": "total area",
+    "at": 0.4
+   },
+   "zoom_t": 4
+  },
+  {
+   "from_phrase": "A road about",
+   "view": {
+    "from": [
+     166.93,
+     -0.52,
+     26
+    ],
+    "to": [
+     166.93,
+     -0.52,
+     30
+    ]
+   },
+   "points": [
+    {
+     "name": "Nauru",
+     "ll": [
+      166.93,
+      -0.52
+     ],
+     "at": 0.0
+    }
+   ],
+   "counter": {
+    "to": 19,
+    "unit": " km",
+    "label": "ring road",
+    "at": 0.5,
+    "dur": 2.0
+   },
+   "zoom_t": 4
+  },
+  {
+   "from_phrase": "Around twelve thousand",
+   "view": {
+    "from": [
+     166.93,
+     -0.52,
+     30
+    ],
+    "to": [
+     166.93,
+     -0.52,
+     22
+    ]
+   },
+   "points": [
+    {
+     "name": "Nauru",
+     "ll": [
+      166.93,
+      -0.52
+     ],
+     "at": 0.0
+    }
+   ],
+   "stat": {
+    "big": "~12,000",
+    "small": "people live here",
+    "at": 0.3
+   },
+   "zoom_t": 3
+  },
+  {
+   "from_phrase": "For decades, its main",
+   "view": {
+    "from": [
+     166.93,
+     -0.52,
+     22
+    ],
+    "to": [
+     166.93,
+     -0.52,
+     22
+    ]
+   },
+   "points": [
+    {
+     "name": "Nauru",
+     "ll": [
+      166.93,
+      -0.52
+     ],
+     "at": 0.0
+    }
+   ],
+   "stat": {
+    "big": "Phosphate",
+    "small": "main export for decades",
+    "at": 0.3
+   },
+   "zoom_t": 3
+  },
+  {
+   "from_phrase": "Tiny on the map",
+   "view": {
+    "from": [
+     166.93,
+     -0.52,
+     22
+    ],
+    "to": [
+     166.93,
+     -0.52,
+     6
+    ]
+   },
+   "points": [
+    {
+     "name": "Nauru",
+     "ll": [
+      166.93,
+      -0.52
+     ],
+     "at": 0.0
+    }
+   ],
+   "zoom_t": 3.5,
+   "inset": {
+    "name": "Nauru",
+    "ll": [
+     166.93,
+     -0.52
+    ],
+    "scale": 3000,
+    "city": {
+     "name": "Yaren",
+     "ll": [
+      166.9209,
+      -0.5477
+     ],
+     "dy": 70,
+     "dx": 0
+    },
+    "at": 0.3
+   }
+  }
+ ],
+ "_not": "Render spec (30.11.2026); ses ve hizalama dosyaları depoda yok"
+}

@@ -1,0 +1,118 @@
+{
+ "hook": "She danced|for days",
+ "scenes": [
+  {
+   "preset": "figures",
+   "from_word": 0,
+   "year": "1518",
+   "figs": [
+    {
+     "kind": "scribe",
+     "x": 270,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "preset": "map",
+   "from_phrase": "This was Strasbourg",
+   "year": "July 1518",
+   "route": [
+    [
+     150,
+     420
+    ],
+    [
+     300,
+     360
+    ]
+   ],
+   "pin": [
+    300,
+    360
+   ],
+   "label": "Strasbourg"
+  },
+  {
+   "preset": "figures",
+   "from_phrase": "Her name was Frau",
+   "year": "Frau Troffea",
+   "figs": [
+    {
+     "kind": "scholar",
+     "x": 270,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "preset": "figures",
+   "from_phrase": "Soon others joined",
+   "year": "Soon, hundreds",
+   "figs": [
+    {
+     "kind": "scribe",
+     "x": 120,
+     "s": 0.8
+    },
+    {
+     "kind": "baker",
+     "x": 270,
+     "s": 0.95
+    },
+    {
+     "kind": "scholar",
+     "x": 420,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "preset": "skyline",
+   "from_phrase": "At the time, people",
+   "fire": false,
+   "year": "Fear and blame"
+  },
+  {
+   "preset": "document",
+   "from_phrase": "Today, historians disagree",
+   "title": "THEORIES",
+   "year": "Historians disagree",
+   "seal": "?"
+  },
+  {
+   "preset": "timeline",
+   "from_phrase": "Many point to",
+   "marks": [
+    {
+     "year": "1518",
+     "label": "Dancing"
+    },
+    {
+     "year": "Today",
+     "label": "Still debated"
+    }
+   ]
+  },
+  {
+   "preset": "stone",
+   "from_phrase": "Some once blamed",
+   "year": "Not the fungus?",
+   "bands": [
+    "ERGOT?",
+    "STRESS?",
+    "FEAR?"
+   ]
+  },
+  {
+   "preset": "skyline",
+   "from_phrase": "Five hundred years",
+   "fire": false,
+   "year": "Still unsolved"
+  }
+ ],
+ "audio": "audio/t3.mp3",
+ "align": "audio/t3.align.json",
+ "tail": 0.5,
+ "_not": "Render spec (30.11.2026); ses ve hizalama dosyaları depoda yok"
+}
