@@ -1,0 +1,15 @@
+{
+ "paket_surumu": 2, "surum": 1, "tarih": "2026-12-02", "hesap": "geography", "hazir": true, "ses": "Geography", "saat": "16:00",
+ "videolar": [
+  {"dosya": "G1.mp4", "sira": 1, "saat": "16:00", "sure_sn": 35.7, "yapay_zeka": true,
+   "tiktok_baslik": "This piece of America is stuck inside Canada.",
+   "yt_baslik": "Part of America is stuck inside Canada | Northwest Angle #shorts",
+   "metin": "The Northwest Angle, Minnesota, is the only place in the lower 48 north of the 49th parallel. By land you have to drive through Canada. Did you know this? 👇 #geography #geofacts #maps #usa #minnesota #canada #worldgeography",
+   "yt_etiketler": ["Northwest Angle", "geography", "Minnesota", "border", "map"]},
+  {"dosya": "G2.mp4", "sira": 2, "saat": "23:00", "sure_sn": 26.0, "yapay_zeka": true,
+   "tiktok_baslik": "Only 2 countries on Earth are doubly landlocked.",
+   "yt_baslik": "Only 2 countries are doubly landlocked | Uzbekistan #shorts",
+   "metin": "Uzbekistan and Liechtenstein are the only doubly landlocked countries: no coast, and no neighbor with an ocean coast. Did you know? 👇 #geography #geofacts #uzbekistan #liechtenstein #landlocked #maps #worldgeography",
+   "yt_etiketler": ["Uzbekistan", "doubly landlocked", "geography", "Liechtenstein", "map"]}
+ ]
+}
