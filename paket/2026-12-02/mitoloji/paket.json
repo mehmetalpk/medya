@@ -1,0 +1,45 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-02",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Orpheus + Icarus",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 93.5,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Orpheus: the musician who walked into the Underworld",
+   "yt_baslik": "Orpheus and Eurydice: Greek Myth Retold #shorts",
+   "metin": "One song, one rule, and a look back that changed everything. Would you have turned around? 👇 #mythology #greekmythology #storytime #mythsofolympus #ancientgreece #legends #orpheus",
+   "yt_etiketler": [
+    "orpheus",
+    "eurydice",
+    "greek mythology",
+    "myth",
+    "storytime"
+   ]
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 92.0,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Icarus and the wings that flew too high",
+   "yt_baslik": "Icarus and Daedalus: Greek Myth Retold #shorts",
+   "metin": "Wings of feather and wax, a warning, and a sky that was too tempting. What would you have done? 👇 #mythology #greekmythology #storytime #mythsofolympus #ancientgreece #legends #icarus",
+   "yt_etiketler": [
+    "icarus",
+    "daedalus",
+    "greek mythology",
+    "myth",
+    "storytime"
+   ]
+  }
+ ]
+}
