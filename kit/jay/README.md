@@ -3,9 +3,8 @@
 **Durum: ONAY BEKLİYOR.** Günlük pakete bağlanmadı. `ttvideolar`'a yazma yetkisi yok; onaylanırsa alıcı hesap `render_jay_v2.py`'yi
 `tools/uretici_en/jay/` altına işler (`../lib/common.py` orada zaten var; başka yerdeyse `JAY_LIB=<lib yolu>` ortam değişkeni).
 
-Önizleme: `onizleme/streamer_hareket_v2.mp4` (17,3 sn, 2 MB) ve `onizleme/streamer_hareket_v2_kareler.png` (kanca 0/0,1/0,3 sn, 1/2/4/8 sn, oy kartı).
-**UYARI:** Bu örnekte SES YOK. ElevenLabs isteği HTTP 401 döndü (anahtar reddedildi; yeniden denenmedi). Altyazı/ağız/klavye ritmi,
-cümleyi 0,066 sn/karakter ile elle hizalayan sahte bir ses zarfından geldi; video sessizdir. Onaydan sonra gerçek sesle (tts.py) yeniden alınmalı.
+Önizleme: `onizleme/streamer_hareket_v2.mp4` (17,5 sn, 2,2 MB) ve `onizleme/streamer_hareket_v2_kareler.png` (kanca 0/0,1/0,3 sn, 1/2/4/8 sn, oy kartı).
+Ses: gerçek ElevenLabs sesi (Lukas, tek istek), altyazı/ağız/klavye ritmi bu sesin zarfından ve zaman damgalarından gelir.
 Kanca (örnek metin): "I streamed 30 days with 0 viewers. Today, one person finally showed up! Then chat went wild, and a boss smashed my castle! I almost quit, but I fought back, and I won! Now you decide. Should I go all in, or quit?"
 
 ## Kullanım
@@ -31,8 +30,8 @@ C7 izleyici pop 1,3×→1× 0,2 sn + yeşil/kırmızı 0,8 sn ✔ · C8 sohbet a
 D10 ilk karede zoom-punch 1,15×→1× (0,3 sn) + shock + sarsıntı ✔ · D11 5 sn'de bir kadraj (wide→facecam→oyun→Jay, 0,3 sn kayma, yavaş yakınlaşma), olayda zoom ✔ (kesme yok) · D12 oy kartı zıplayarak girer, A/B sırayla vurgulanır ✔.
 Altyazı balonu kameradan bağımsız sabit konumda çizilir (zoom'da kırpılmaz); zoomlu kadrajlarda sohbet kutusunun alt kısmını örter.
 
-## Test sonuçları (sahte hizalı, sessiz örnek; 17,27 sn, 518 kare)
+## Test sonuçları (gerçek sesli örnek; 17,53 sn, 525 kare)
 - Aynı t → aynı kare: evet. Eski/yeni kare başı render (1080×1920'e ölçekleme dahil, kodlama hariç): 0,011 sn / 0,030 sn. Tam örnek ≈19 sn.
-- Ardışık kare farkı (ort. mutlak, 0–255): en düşük 0,48; medyan 1,10. 1→1,033 sn: 0,68 · 2→2,033: 0,60 · 4→4,033: 0,76 · 8→8,033: 11,3 (kadraj/olay).
-- 0,5 sn aralıklı kare çiftleri: en düşük ortalama fark 2,63 (blok bazlı en düşük 5,29); ardışık fark <0,2 olan durağan aralık: 0,00 sn (en uzun durağan aralık yok).
-- Mood değişimleri arası en uzun aralık 2,7 sn (hedef ≤4–6 sn). Güvenli bölge: yerleşim v1 ile aynı (yüz/facecam y=450–1300 px içinde). Dikkat: v1'de de alt ~450 px (Jay gövdesi) ve sağ ~150 px (izleyici sayacı, okçu) dolu; v2 bunlara yalnızca hareket ekledi (kollar/eller gövde bölgesinde, kaldırılan kollar y≈1170 px'e çıkar), yeni sabit öğe eklemedi.
+- Ardışık kare farkı (ort. mutlak, 0–255): en düşük 0,51; medyan 1,16 (1/2/4/8 sn → sonraki kare: 1,01 / 1,55 / 1,11 / 1,30).
+- 0,5 sn aralıklı kare çiftleri: en düşük ortalama fark 2,48 (blok bazlı en düşük 5,10); ardışık fark <0,2 olan durağan aralık: 0,00 sn (en uzun durağan aralık yok).
+- Mood değişimleri arası en uzun aralık 3,5 sn (hedef ≤4–6 sn). Güvenli bölge: yerleşim v1 ile aynı (yüz/facecam y=450–1300 px içinde). Dikkat: v1'de de alt ~450 px (Jay gövdesi) ve sağ ~150 px (izleyici sayacı, okçu) dolu; v2 bunlara yalnızca hareket ekledi (kollar/eller gövde bölgesinde, kaldırılan kollar y≈1170 px'e çıkar), yeni sabit öğe eklemedi.
