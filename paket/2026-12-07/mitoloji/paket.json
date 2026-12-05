@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-07",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Arachne + Cassandra",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 97.3,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Athena vs 1 weaver: Arachne's tapestry contest",
+   "yt_baslik": "Arachne: Greek Myth Retold #shorts",
+   "metin": "1 mortal weaver, 1 goddess, 2 looms. The contest of Athena and Arachne. Would you have dared? 👇 #mythology #greekmythology #storytime #mythsofolympus #ancientgreece #legends #arachne",
+   "yt_etiketler": [
+    "arachne",
+    "athena",
+    "greek mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "1 mortal weaver dared to challenge Athena.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 92.5,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Apollo's 1 gift and the curse nobody believed: Cassandra",
+   "yt_baslik": "Cassandra: Greek Myth Retold #shorts",
+   "metin": "She saw the fall of Troy coming, and no one believed her. The myth of Cassandra. Would you have listened? 👇 #mythology #greekmythology #storytime #mythsofolympus #ancientgreece #legends #cassandra",
+   "yt_etiketler": [
+    "cassandra",
+    "apollo",
+    "troy",
+    "greek mythology",
+    "storytime"
+   ],
+   "kanca": "Apollo gave Cassandra 1 gift, and then cursed it.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
