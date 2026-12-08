@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-09",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 32.2,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Bolivia has no coast, yet 5,000 navy sailors.",
+   "yt_baslik": "Bolivia has no coast, yet 5,000 navy sailors #shorts",
+   "metin": "Landlocked Bolivia lost its coast to Chile in a war that began in 1879, yet its navy has roughly 5,000 personnel and sails on Lake Titicaca. Did you know this? 👇 #geography #geofacts #maps #bolivia #landlocked #navy",
+   "yt_etiketler": [
+    "Bolivia navy",
+    "landlocked navy",
+    "Lake Titicaca",
+    "geography",
+    "South America",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 23.0,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "The Gambia is never wider than about 30 miles.",
+   "yt_baslik": "The Gambia is never wider than 30 miles #shorts",
+   "metin": "The Gambia, a thin strip of West Africa surrounded by Senegal except for a short Atlantic coast, is never wider than about 30 miles and covers just over 4,000 square miles. Did you know? 👇 #geography #geofacts #maps #gambia #africa #borders",
+   "yt_etiketler": [
+    "Gambia",
+    "Senegal",
+    "narrow country",
+    "geography",
+    "Africa",
+    "map"
+   ]
+  }
+ ]
+}
