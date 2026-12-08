@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-09",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T14.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 45.8,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 97, Rome ran on 9 aqueducts.",
+   "yt_baslik": "Rome's 9 Aqueducts: How Rome Got Its Water (AD 97) | Ancient Rome #shorts",
+   "metin": "In AD 97, Frontinus reported nine aqueducts feeding Rome, most of them running underground or at ground level. Would you have drunk from the Marcia? 👇 #history #historyfacts #rome #ancientrome #romanempire #aqueduct #romanengineering",
+   "yt_etiketler": [
+    "Roman aqueducts",
+    "Frontinus",
+    "Roman Empire",
+    "AD 97",
+    "history"
+   ],
+   "kanca": "In A.D. 97, Rome ran on nine aqueducts.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T15.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 42.7,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 103, Rome rebuilt a stadium for about 150,000.",
+   "yt_baslik": "Circus Maximus: Rome's 150,000-Seat Racetrack (AD 103) | Ancient Rome #shorts",
+   "metin": "The Circus Maximus held roughly 150,000 people, though historians disagree on the exact number. Would you have grabbed a seat? 👇 #history #historyfacts #rome #ancientrome #romanempire #circusmaximus #romanhistory",
+   "yt_etiketler": [
+    "Circus Maximus",
+    "Roman Empire",
+    "ancient Rome",
+    "AD 103",
+    "history"
+   ],
+   "kanca": "In A.D. 103, Rome rebuilt a stadium for about one hundred fifty thousand people.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
