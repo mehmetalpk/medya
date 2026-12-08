@@ -1,0 +1,32 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-09",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 7 of 30",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 67.5,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 7 of 30. A streamer with 400 followers wants to collab.",
+   "yt_baslik": "Day 7 of 30: a 400-follower streamer wants a collab #shorts",
+   "metin": "Day 7 of 30. One collab offer, 400 followers, 12 viewers. Jay went from 12 to 58 viewers. What should Jay do on Day 8? Comment A or B 👇 A: team up with Nova every week. B: keep streaming solo. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": [
+    "pixel art",
+    "streamer",
+    "story",
+    "gaming series"
+   ]
+  }
+ ]
+}
