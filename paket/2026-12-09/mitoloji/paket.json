@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-09",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Odin's Eye + Inanna's Descent",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 92.8,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Odin gave up 1 eye for a single drink",
+   "yt_baslik": "Odin's Eye and Mimir's Well: Norse Myth Retold #shorts",
+   "metin": "Odin gave up 1 eye for a single drink of water. The Norse myth of Mimir's well and the one-eyed god. Would you have paid the price? 👇 #mythology #norsemythology #storytime #myth #odin",
+   "yt_etiketler": [
+    "odin",
+    "mimir",
+    "norse mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Odin gave up 1 eye for a single drink of water.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 102.5,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Inanna lost something at each of 7 gates",
+   "yt_baslik": "Inanna's Descent: Sumerian Myth Retold #shorts",
+   "metin": "Inanna lost something at each of 7 gates. The Sumerian myth of the goddess who went down to the underworld. Would you have gone? 👇 #mythology #sumerian #storytime #myth #inanna",
+   "yt_etiketler": [
+    "inanna",
+    "ereshkigal",
+    "sumerian mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Inanna lost something at each of 7 gates.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
