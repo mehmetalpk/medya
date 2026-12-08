@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-07",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T10.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 46.6,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 216, Rome opened baths for 1,600 people.",
+   "yt_baslik": "Baths of Caracalla: Rome's 1,600-Person Bath (AD 216) | Ancient Rome #shorts",
+   "metin": "Rome's Baths of Caracalla were built for about 1,600 bathers at once. Would you have visited? 👇 #history #historyfacts #rome #ancientrome #romanempire #caracalla #romanbaths",
+   "yt_etiketler": [
+    "Baths of Caracalla",
+    "Roman baths",
+    "ancient Rome",
+    "AD 216",
+    "history"
+   ],
+   "kanca": "In A.D. 216, Rome opened baths for sixteen hundred people at once.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T11.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 48.1,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 122, Rome began an 80-mile wall across Britain.",
+   "yt_baslik": "Hadrian's Wall: Rome's 80-Mile Frontier (AD 122) | Ancient Rome #shorts",
+   "metin": "Hadrian's Wall began in AD 122 and ran about 73 modern miles across Britain. Have you walked it? 👇 #history #historyfacts #rome #ancientrome #romanempire #hadrianswall #britain",
+   "yt_etiketler": [
+    "Hadrian's Wall",
+    "Roman Britain",
+    "ancient Rome",
+    "AD 122",
+    "history"
+   ],
+   "kanca": "In A.D. 122, Rome began an eighty-mile wall across Britain.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-05",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T6.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 33.7,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 80, Rome opened an arena for 50,000 people.",
+   "yt_baslik": "The Colosseum: Rome's 50,000-Seat Arena | Ancient Rome #shorts",
+   "metin": "In A.D. 80, Rome opened the Colosseum with 80 arched entrances. Would you have found your seat? 👇 #history #historyfacts #rome #ancientrome #colosseum #romanempire #architecture",
+   "yt_etiketler": [
+    "Colosseum",
+    "ancient Rome",
+    "Roman Empire",
+    "history",
+    "architecture"
+   ],
+   "kanca": "In A.D. 80, Rome opened an arena for fifty thousand people.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T7.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 39.3,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In 312 BC, Rome began a road you can still walk.",
+   "yt_baslik": "The Appian Way: Rome's First Great Road (312 BC) | Ancient Rome #shorts",
+   "metin": "Rome began the Appian Way in 312 BC, and parts of it survive today. Would you walk it? 👇 #history #historyfacts #rome #ancientrome #appianway #romanempire #roads",
+   "yt_etiketler": [
+    "Appian Way",
+    "ancient Rome",
+    "Roman roads",
+    "history",
+    "Roman Empire"
+   ],
+   "kanca": "In 312 B.C., Rome began a road you can still walk.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

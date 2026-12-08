@@ -1,0 +1,12 @@
+{
+  "paket_surumu": 2, "surum": 1, "tarih": "2026-12-06", "hesap": "streamer", "saat": "15:00", "hazir": true,
+  "bolum": "Day 4 of 30",
+  "videolar": [
+    {"dosya": "S1.mp4", "sira": 1, "saat": "15:00", "sure_sn": 70.3, "yapay_zeka": true,
+     "kanca_kontrol": true, "rakam_var": true, "ilk_kanit_3_5sn": true, "vaat_gövdede_tutuyor": true, "hareket_v2": true,
+     "tiktok_baslik": "Day 4 of 30. A troll spammed my stream 200 times in 1 minute.",
+     "yt_baslik": "Day 4 of 30: a troll spammed my stream 200 times #shorts",
+     "metin": "Day 4 of 30. One troll, 200 messages, 1 minute. Jay just learned slow mode. What should Jay do on Day 5? Comment A or B 👇 A: ban the troll for good. B: invite the troll to play a match. #pixelart #streamer #storytime #gaming #series #indiegame",
+     "yt_etiketler": ["pixel art", "streamer", "story", "gaming series"]}
+  ]
+}

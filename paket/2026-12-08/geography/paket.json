@@ -1,0 +1,17 @@
+{
+ "paket_surumu": 2, "surum": 1, "tarih": "2026-12-08", "hesap": "geography", "hazir": true, "ses": "Geography", "saat": "16:00",
+ "videolar": [
+  {"dosya": "G1.mp4", "sira": 1, "saat": "16:00", "sure_sn": 28.6, "yapay_zeka": true,
+   "kanca_kontrol": true, "rakam_var": true, "ilk_kanit_3_5sn": true, "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "The US–Canada border is 5,525 miles long.",
+   "yt_baslik": "The US–Canada border is 5,525 miles long #shorts",
+   "metin": "The US and Canada share about 5,525 miles of border, the longest land border on Earth. Kazakhstan and Russia come second at roughly 4,700 miles. Did you know this? 👇 #geography #geofacts #maps #usa #canada #borders",
+   "yt_etiketler": ["US Canada border", "longest border", "geography", "Canada", "United States", "map"]},
+  {"dosya": "G2.mp4", "sira": 2, "saat": "23:00", "sure_sn": 26.6, "yapay_zeka": true,
+   "kanca_kontrol": true, "rakam_var": true, "ilk_kanit_3_5sn": true, "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Only 2 countries are landlocked twice.",
+   "yt_baslik": "Only 2 countries are landlocked twice #shorts",
+   "metin": "Uzbekistan and Liechtenstein are the only two doubly landlocked countries: every neighbor is landlocked too. Liechtenstein covers about 62 square miles, close to Washington, D.C. Did you know? 👇 #geography #geofacts #maps #landlocked #uzbekistan #liechtenstein",
+   "yt_etiketler": ["doubly landlocked", "Uzbekistan", "Liechtenstein", "geography", "landlocked countries", "map"]}
+ ]
+}

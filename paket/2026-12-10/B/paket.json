@@ -1,0 +1,82 @@
+{
+ "paket_surumu": 1,
+ "surum": 1,
+ "tarih": "2026-12-10",
+ "hesap": "redditsel",
+ "hat": "B",
+ "saat": "16:30",
+ "seri": "Babaannemin Misafir Ücreti",
+ "ses": "İrem",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "hazir": true,
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "videolar": [
+  {
+   "dosya": "B1.mp4",
+   "part": 1,
+   "saat": "16:30",
+   "sure_sn": 38.2,
+   "tiktok_baslik": "Babaannem bir geceye 100 lira misafir ücreti yazdı.",
+   "yt_baslik": "Babaannem bir geceye 100 lira misafir ücreti yazdı. | Babaannemin Misafir Ücreti Part 1 #shorts",
+   "metin": "Babaannem bir geceye 100 lira misafir ücreti yazdı. Sizin ailede de misafirden ücret isteyen biri var mı? 👇\nPart 1 — devamı 17:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #babaanne #aile #komedi #çizgifilm #keşfet #fyp",
+   "yt_etiketler": [
+    "babaanne",
+    "aile",
+    "misafir",
+    "komedi",
+    "çizgi film",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 8
+  },
+  {
+   "dosya": "B2.mp4",
+   "part": 2,
+   "saat": "17:30",
+   "sure_sn": 37.4,
+   "tiktok_baslik": "Misafir ücreti koyan babaannem, bizde 22 gece kalmıştı.",
+   "yt_baslik": "Misafir ücreti koyan babaannem, bizde 22 gece kalmıştı. | Babaannemin Misafir Ücreti Part 2 #shorts",
+   "metin": "Misafir ücreti koyan babaannem, bizde 22 gece kalmıştı. Sence babaanne faturayı ödemeli mi? 👇\nPart 2 — FİNAL 21:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #babaanne #aile #komedi #çizgifilm #keşfet #fyp",
+   "yt_etiketler": [
+    "babaanne",
+    "aile",
+    "misafir",
+    "komedi",
+    "çizgi film",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "B3.mp4",
+   "part": 3,
+   "saat": "21:30",
+   "sure_sn": 38.8,
+   "tiktok_baslik": "Babaannem kendi misafir kuralına 1.900 lira ödedi.",
+   "yt_baslik": "Babaannem kendi misafir kuralına 1.900 lira ödedi. | Babaannemin Misafir Ücreti Part 3 #shorts",
+   "metin": "Babaannem kendi misafir kuralına 1.900 lira ödedi. Sizin ailede de kuralı kendine uygulamayan bir büyük var mı? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #babaanne #aile #komedi #çizgifilm #keşfet #fyp",
+   "yt_etiketler": [
+    "babaanne",
+    "aile",
+    "misafir",
+    "komedi",
+    "çizgi film",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
