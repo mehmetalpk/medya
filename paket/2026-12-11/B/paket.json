@@ -1,0 +1,79 @@
+{
+ "paket_surumu": 1,
+ "surum": 1,
+ "tarih": "2026-12-11",
+ "hesap": "redditsel",
+ "hat": "B",
+ "saat": "16:30",
+ "seri": "Kuzenimin Veresiye Faizi",
+ "ses": "Emrullah",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "hazir": true,
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "videolar": [
+  {
+   "dosya": "B1.mp4",
+   "part": 1,
+   "saat": "16:30",
+   "sure_sn": 33.6,
+   "tiktok_baslik": "Kuzenim dedemin veresiye defterine 200 liralık faiz yazdı.",
+   "yt_baslik": "Kuzenim dedemin veresiye defterine 200 liralık faiz yazdı. | Kuzenimin Veresiye Faizi Part 1 #shorts",
+   "metin": "Kuzenim dedemin veresiye defterine 200 liralık faiz yazdı. Sizin ailede de borç defteri tutan biri var mı? 👇\nPart 1 — devamı 17:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #aile #bakkal #dede #komedi #veresiye #keşfet #fyp",
+   "yt_etiketler": [
+    "veresiye",
+    "bakkal",
+    "dede",
+    "faiz",
+    "aile komedisi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 8
+  },
+  {
+   "dosya": "B2.mp4",
+   "part": 2,
+   "saat": "17:30",
+   "sure_sn": 30.4,
+   "tiktok_baslik": "Faiz koyan kuzenimin 15 yıllık veresiye borcu çıktı.",
+   "yt_baslik": "Faiz koyan kuzenimin 15 yıllık veresiye borcu çıktı. | Kuzenimin Veresiye Faizi Part 2 #shorts",
+   "metin": "Faiz koyan kuzenimin 15 yıllık veresiye borcu çıktı. Sence kim haklı? 👇\nPart 2 — FİNAL 21:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #aile #bakkal #dede #komedi #veresiye #keşfet #fyp",
+   "yt_etiketler": [
+    "veresiye",
+    "bakkal",
+    "dede",
+    "faiz",
+    "aile komedisi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "B3.mp4",
+   "part": 3,
+   "saat": "21:30",
+   "sure_sn": 33.5,
+   "tiktok_baslik": "Dedem kuzenime 14.800 liralık veresiye borcu yazdı.",
+   "yt_baslik": "Dedem kuzenime 14.800 liralık veresiye borcu yazdı. | Kuzenimin Veresiye Faizi Part 3 #shorts",
+   "metin": "Dedem kuzenime 14.800 liralık veresiye borcu yazdı. Sence faizi silmekle iyi mi ettim? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #aile #bakkal #dede #komedi #veresiye #keşfet #fyp",
+   "yt_etiketler": [
+    "veresiye",
+    "bakkal",
+    "dede",
+    "faiz",
+    "aile komedisi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
