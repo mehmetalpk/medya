@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-10",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T16.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 41.8,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 79, Pompeii had about 80 fast-food counters.",
+   "yt_baslik": "Pompeii's 80 Fast-Food Counters (AD 79) | Ancient Rome #shorts",
+   "metin": "Archaeologists have found about 80 street food counters, called thermopolia, in Pompeii. Would you have ordered the duck? 👇 #history #historyfacts #pompeii #ancientrome #romanempire #thermopolium #romanhistory",
+   "yt_etiketler": [
+    "Pompeii",
+    "thermopolium",
+    "Roman Empire",
+    "AD 79",
+    "history"
+   ],
+   "kanca": "In A.D. 79, Pompeii had about eighty fast-food counters.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T17.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 50.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In 450 BC, Rome posted its laws for everyone to read.",
+   "yt_baslik": "Twelve Tables: Rome's Laws on Public Display (450 BC) | Ancient Rome #shorts",
+   "metin": "Around 450 BC, Rome displayed its written laws in the Forum so ordinary people could read them. Historians disagree on some details, including the exact dates. Would you have read them? 👇 #history #historyfacts #rome #ancientrome #romanempire #romanlaw #twelvetables",
+   "yt_etiketler": [
+    "Twelve Tables",
+    "Roman law",
+    "Roman Empire",
+    "450 BC",
+    "history"
+   ],
+   "kanca": "In four hundred fifty B.C., Rome posted its laws for everyone to read.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
