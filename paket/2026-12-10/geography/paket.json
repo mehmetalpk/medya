@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-10",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 26.6,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Alaska and Russia are just 2.4 miles apart.",
+   "yt_baslik": "Alaska and Russia are 2.4 miles apart #shorts",
+   "metin": "Alaska and Russia are just 2.4 miles apart, at the Diomede Islands in the Bering Strait. The International Date Line runs between them, so Big Diomede is about 21 hours ahead of Little Diomede. Did you know this? 👇 #geography #geofacts #maps #alaska #russia #beringstrait",
+   "yt_etiketler": [
+    "Diomede Islands",
+    "Alaska Russia",
+    "date line",
+    "geography",
+    "Bering Strait",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 27.7,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "China spans 5 time zones but uses just 1.",
+   "yt_baslik": "China spans 5 time zones but uses 1 #shorts",
+   "metin": "China spans about 5 time zones, but the whole country officially runs on one clock: Beijing time, UTC+8, set in 1949. The lower 48 United States uses 4. Did you know? 👇 #geography #geofacts #maps #china #timezones #beijing",
+   "yt_etiketler": [
+    "China time zone",
+    "Beijing time",
+    "time zones",
+    "geography",
+    "Asia",
+    "map"
+   ]
+  }
+ ]
+}
