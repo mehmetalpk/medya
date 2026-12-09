@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-10",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Loki's Treasures + Gilgamesh's Test",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 113.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Loki's 1 prank gave the gods 6 treasures",
+   "yt_baslik": "Loki and the Dwarves' Treasures: Norse Myth Retold #shorts",
+   "metin": "Loki's 1 prank gave the gods 6 treasures. The Norse myth of Sif's golden hair, a clever bet and Thor's hammer. Would you have taken the bet? 👇 #mythology #norsemythology #storytime #myth #loki",
+   "yt_etiketler": [
+    "loki",
+    "thor",
+    "norse mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Loki's 1 prank gave the gods 6 treasures.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 113.6,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Gilgamesh failed a 7-day test for eternal life",
+   "yt_baslik": "Gilgamesh and the Test of Sleep: Sumerian Myth Retold #shorts",
+   "metin": "Gilgamesh failed a 7-day test for eternal life. The ancient Mesopotamian tale of the king, the sleep test and a stolen plant. Would you have stayed awake? 👇 #mythology #gilgamesh #storytime #myth #mesopotamia",
+   "yt_etiketler": [
+    "gilgamesh",
+    "utnapishtim",
+    "mesopotamian mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Gilgamesh failed a 7-day test for eternal life.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
