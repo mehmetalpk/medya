@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-11",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Tyr and Fenrir + Thoth's Five Days",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 102.3,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Tyr gave up 1 hand to bind a giant wolf",
+   "yt_baslik": "Tyr and the Wolf Fenrir: Norse Myth Retold #shorts",
+   "metin": "Tyr gave up 1 hand to bind a giant wolf. The Norse myth of Fenrir, the ribbon Gleipnir and a promise that cost a god his hand. Would you have done it? 👇 #mythology #norsemythology #storytime #myth #tyr",
+   "yt_etiketler": [
+    "tyr",
+    "fenrir",
+    "norse mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Tyr gave up one hand to bind a giant wolf.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 91.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Thoth won 5 extra days from the moon",
+   "yt_baslik": "Thoth and the Five Extra Days: Egyptian Myth Retold #shorts",
+   "metin": "Thoth won 5 extra days from the moon. The Egyptian myth of a cursed goddess, a board game and a calendar loophole. Would you have taken the bet? 👇 #mythology #egyptianmythology #storytime #myth #thoth",
+   "yt_etiketler": [
+    "thoth",
+    "nut",
+    "egyptian mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Thoth won five extra days from the moon.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
