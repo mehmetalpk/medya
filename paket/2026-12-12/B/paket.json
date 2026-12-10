@@ -1,0 +1,79 @@
+{
+ "paket_surumu": 1,
+ "surum": 1,
+ "tarih": "2026-12-12",
+ "hesap": "redditsel",
+ "hat": "B",
+ "saat": "16:30",
+ "seri": "Servis Şoförümün Gecikme Cezası",
+ "ses": "İrem",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "hazir": true,
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "videolar": [
+  {
+   "dosya": "B1.mp4",
+   "part": 1,
+   "saat": "16:30",
+   "sure_sn": 39.5,
+   "tiktok_baslik": "Servis şoförümüz geç kalana 20 lira ceza koydu.",
+   "yt_baslik": "Servis şoförümüz geç kalana 20 lira ceza koydu. | Servis Şoförümün Gecikme Cezası Part 1 #shorts",
+   "metin": "Servis şoförümüz geç kalana 20 lira ceza koydu. Sizin servisinizde geç kalana ceza var mı? 👇\nPart 1 — devamı 17:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #servis #şoför #işyeri #komedi #ceza #keşfet #fyp",
+   "yt_etiketler": [
+    "servis",
+    "şoför",
+    "işyeri",
+    "ceza",
+    "komedi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 8
+  },
+  {
+   "dosya": "B2.mp4",
+   "part": 2,
+   "saat": "17:30",
+   "sure_sn": 39.1,
+   "tiktok_baslik": "Geç kalana ceza koyan şoför 5 gün üst üste geç geldi.",
+   "yt_baslik": "Ceza koyan şoför 5 gün üst üste geç geldi. | Servis Şoförümün Gecikme Cezası Part 2 #shorts",
+   "metin": "Geç kalana ceza koyan şoför 5 gün üst üste geç geldi. Sizce şoför ne ödemeli? 👇\nPart 2 — FİNAL 21:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #servis #şoför #işyeri #komedi #ceza #keşfet #fyp",
+   "yt_etiketler": [
+    "servis",
+    "şoför",
+    "işyeri",
+    "ceza",
+    "komedi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "B3.mp4",
+   "part": 3,
+   "saat": "21:30",
+   "sure_sn": 36.8,
+   "tiktok_baslik": "Servis şoförü kendi cezasına 1.200 lira ödedi.",
+   "yt_baslik": "Servis şoförü kendi cezasına 1.200 lira ödedi. | Servis Şoförümün Gecikme Cezası Part 3 #shorts",
+   "metin": "Servis şoförü kendi cezasına 1.200 lira ödedi. Sizin servisinizde en çok geç kalan kim? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #servis #şoför #işyeri #komedi #ceza #keşfet #fyp",
+   "yt_etiketler": [
+    "servis",
+    "şoför",
+    "işyeri",
+    "ceza",
+    "komedi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
