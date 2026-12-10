@@ -1,0 +1,32 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-11",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 9 of 30",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 62.5,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 9 of 30. My cat joined my 20 viewer stream.",
+   "yt_baslik": "Day 9 of 30: my cat joined my 20-viewer stream #shorts",
+   "metin": "Day 9 of 30. My cat joined my 20 viewer stream, and viewers hit 74. Mochi unplugged my mic, then one lucky click won the boss fight. What should Jay do on Day 10? Comment A or B 👇 A: cat on every stream. B: cat once a week. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": [
+    "pixel art",
+    "streamer",
+    "story",
+    "gaming series"
+   ]
+  }
+ ]
+}
