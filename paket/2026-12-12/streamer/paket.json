@@ -1,0 +1,27 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-12",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 10 of 30",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 63.5,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 10 of 30. I spent $900 on a PC for 74 viewers.",
+   "yt_baslik": "Day 10 of 30: I spent $900 on a PC for 74 viewers #shorts",
+   "metin": "Day 10 of 30. I spent $900 on a new PC for 74 viewers, and it worked. Mochi stays on every stream. What should Jay do on Day 11? Comment A or B 👇 A: buy Mochi a desk. B: save for a better mic. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": ["pixel art", "streamer", "story", "gaming series"]
+  }
+ ]
+}
