@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-12",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T20.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 40.0,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 80, Rome opened an arena with 80 doors.",
+   "yt_baslik": "Colosseum: 80 Numbered Entrances (AD 80) | Ancient Rome #shorts",
+   "metin": "The Colosseum's ground-floor arches were numbered, and tickets matched them. Historians estimate about 50,000 spectators. Would you have found your seat? 👇 #history #historyfacts #rome #ancientrome #romanempire #colosseum #romanengineering",
+   "yt_etiketler": [
+    "Colosseum",
+    "Roman Empire",
+    "ancient Rome",
+    "AD 80",
+    "history"
+   ],
+   "kanca": "In A.D. 80, Rome opened an arena with eighty doors.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T21.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 39.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In 312 BC, Rome began a road still walkable today.",
+   "yt_baslik": "The Appian Way: Rome's Road Still Walkable Today (312 BC) | Ancient Rome #shorts",
+   "metin": "Work on the Appian Way began in 312 BC under the censor Appius Claudius Caecus, and stretches of it can still be walked. Would you walk it? 👇 #history #historyfacts #rome #ancientrome #romanempire #appianway #romanroads",
+   "yt_etiketler": [
+    "Appian Way",
+    "Roman roads",
+    "Roman Empire",
+    "312 BC",
+    "history"
+   ],
+   "kanca": "In three hundred twelve B.C., Rome began a road still walkable today.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
