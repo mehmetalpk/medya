@@ -1,0 +1,37 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-14",
+ "hesap": "islamik",
+ "saat": "16:00",
+ "hazir": true,
+ "seri": "Bedir ve Enfal 9 (tek video)",
+ "ses": "QftNgZhlSOYKrYbk7WR7",
+ "not": "Tek video (Enfal 9-10, Âl-i İmrân 123; sayılar kaynağa göre değişir). 12.12 ve 13.12 16:00 slotları dolu; bu yüzden 14.12 16:00.",
+ "altyazi_v2": true,
+ "videolar": [
+  {
+   "tiktok_baslik": "Bedir'de 313 kişi 🌙",
+   "yt_baslik": "Bedir'de 313 kişi, yaklaşık 1.000 kişiye karşıydı: Enfal 9 #shorts",
+   "metin": "Bedir'de 313 kişi, yaklaşık 1.000 kişiye karşıydı 🌙 Enfal 9 ve Âl-i İmrân 123. ayetler. Hangi ayeti ezbere biliyorsun? 👇 Takip etmeyi unutma ✅ #bedir #enfal #kuran #islam #keşfet #fyp",
+   "yt_etiketler": [
+    "bedir",
+    "enfal suresi",
+    "âl-i imrân",
+    "kuran",
+    "islam"
+   ],
+   "kanca": "Bedir'de 313 kişi, yaklaşık 1.000 kişiye karşıydı.",
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "part": 1,
+   "saat": "16:00",
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "sure_sn": 27.7
+  }
+ ]
+}
