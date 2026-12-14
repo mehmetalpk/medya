@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-15",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 27.8,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Russia and Alaska are 2.4 miles apart.",
+   "yt_baslik": "Russia and Alaska are 2.4 miles apart #shorts",
+   "metin": "Russia and Alaska are about 2.4 miles apart, and the Date Line runs between the Diomede Islands. Did you know this? 👇 #geography #geofacts #maps #alaska #russia #dateline",
+   "yt_etiketler": [
+    "Diomede Islands",
+    "Alaska",
+    "Russia",
+    "Bering Strait",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 24.7,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "China has 1 time zone, not 5.",
+   "yt_baslik": "China has 1 time zone, not 5 #shorts",
+   "metin": "China is roughly 3,100 miles wide, about five time zones, yet the whole country runs on Beijing time. Did you know this? 👇 #geography #geofacts #maps #china #timezones #beijing",
+   "yt_etiketler": [
+    "China",
+    "time zones",
+    "Beijing time",
+    "UTC+8",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}
