@@ -1,0 +1,37 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-15",
+ "hesap": "islamik",
+ "saat": "16:00",
+ "hazir": true,
+ "seri": "Hicret: Sevr Mağarası'nda 3 gece (tek video)",
+ "ses": "QftNgZhlSOYKrYbk7WR7",
+ "not": "Tek video (Tevbe 40; TDV İslâm Ansiklopedisi 'Sevr Mağarası' maddesi: üç gece). 12.12-14.12 16:00 slotları dolu; 15.12 16:00 boş olduğu için buraya. Mağara çevresindeki anlatılar (örümcek ağı, güvercin) rivayet olduğu için metne alınmadı.",
+ "altyazi_v2": true,
+ "videolar": [
+  {
+   "tiktok_baslik": "Sevr Mağarası'nda geçen 3 gece 🌙",
+   "yt_baslik": "Sevr Mağarası'nda geçen 3 gece: Hicret ve Tevbe 40 #shorts",
+   "metin": "Sevr Mağarası'nda geçen 3 gece 🌙 Hicret yolculuğunda mağaradaki üç gece ve Tevbe suresi 40. ayet. Sence bu üç gecede en çok neye ihtiyaçları vardı? 👇 Takip etmeyi unutma ✅ #hicret #sevrmağarası #tevbe #kuran #islam #keşfet #fyp",
+   "yt_etiketler": [
+    "hicret",
+    "sevr mağarası",
+    "tevbe suresi",
+    "kuran",
+    "islam"
+   ],
+   "kanca": "Sevr Mağarası'nda geçen üç gece.",
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "part": 1,
+   "saat": "16:00",
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "sure_sn": 25.5
+  }
+ ]
+}

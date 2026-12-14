@@ -1,0 +1,13 @@
+{
+ "paket_surumu": 2, "surum": 1, "tarih": "2026-12-14", "hesap": "streamer", "saat": "15:00", "hazir": true,
+ "bolum": "Day 12 of 30",
+ "not": "Dal: A (oylar/streamer.json yok, varsayılan). Day 11 A: give Mochi a mic.",
+ "videolar": [
+  {"dosya": "S1.mp4", "sira": 1, "saat": "15:00", "sure_sn": 60.9, "yapay_zeka": true,
+   "kanca_kontrol": true, "rakam_var": true, "ilk_kanit_3_5sn": true, "vaat_gövdede_tutuyor": true, "hareket_v2": true,
+   "tiktok_baslik": "Day 12 of 30. I gave my cat a $25 mic.",
+   "yt_baslik": "Day 12 of 30: I gave my cat a $25 mic #shorts",
+   "metin": "Day 12 of 30. I gave my cat a $25 mic, and viewers went from 130 to 210. One meow, one boss fight, 1 life left. What should Jay do on Day 13? Comment A or B 👇 A: Mochi co-hosts every stream. B: Mochi picks the next game. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": ["pixel art", "streamer", "story", "gaming series"]}
+ ]
+}

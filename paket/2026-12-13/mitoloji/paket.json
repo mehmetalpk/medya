@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-13",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Ra's Red Beer + The Death of Baldr",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 105.8,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Ra flooded a desert with 7,000 jars of red beer",
+   "yt_baslik": "Ra's Red Beer and Sekhmet: Egyptian Myth Retold #shorts",
+   "metin": "Ra flooded a desert with 7,000 jars of red beer. The Egyptian myth of a lioness goddess and the clever trick that saved humanity. Would you have tried it? 👇 #mythology #egyptianmythology #storytime #myth #sekhmet",
+   "yt_etiketler": [
+    "ra",
+    "sekhmet",
+    "egyptian mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Ra flooded a desert with 7,000 jars of red beer.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 111.0,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Frigg asked everything alive to spare Baldr, except 1 plant",
+   "yt_baslik": "The Death of Baldr: Norse Myth Retold #shorts",
+   "metin": "Frigg asked everything alive to spare Baldr, except 1 plant. The Norse myth of mistletoe, a blind god's throw and the one tear that never fell. Would you have noticed? 👇 #mythology #norsemythology #storytime #myth #baldr",
+   "yt_etiketler": [
+    "baldr",
+    "frigg",
+    "norse mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Frigg asked everything alive to spare Baldr, except 1 plant.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "paket_surumu": 1,
+ "surum": 1,
+ "tarih": "2026-12-16",
+ "hesap": "redditsel",
+ "hat": "B",
+ "saat": "16:30",
+ "seri": "Manavımın Pazarlık Cezası",
+ "ses": "İrem",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "hazir": true,
+ "videolar": [
+  {
+   "dosya": "B1.mp4",
+   "part": 1,
+   "saat": "16:30",
+   "sure_sn": 35.9,
+   "tiktok_baslik": "Manavım pazarlık edene 10 TL ceza koydu.",
+   "yt_baslik": "Manavım pazarlık edene 10 TL ceza koydu. | Manavımın Pazarlık Cezası Part 1 #shorts",
+   "metin": "Manavım pazarlık edene 10 TL ceza koydu. Sizin manavınız pazarlığa nasıl bakıyor? 👇\nPart 1 — devamı 17:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #manav #esnaf #mahalle #pazarlık #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "manav",
+    "esnaf",
+    "mahalle",
+    "pazarlık",
+    "komedi",
+    "keşfet"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 7
+  },
+  {
+   "dosya": "B2.mp4",
+   "part": 2,
+   "saat": "17:30",
+   "sure_sn": 35.6,
+   "tiktok_baslik": "Pazarlık cezası koyan manavım halde 14 kez pazarlık etti.",
+   "yt_baslik": "Pazarlık cezası koyan manavım halde 14 kez pazarlık etti. | Manavımın Pazarlık Cezası Part 2 #shorts",
+   "metin": "Pazarlık cezası koyan manavım halde 14 kez pazarlık etti. Sence Cemal Usta kendi kuralına uyacak mı? 👇\nPart 2 — FİNAL 21:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #manav #esnaf #mahalle #pazarlık #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "manav",
+    "esnaf",
+    "mahalle",
+    "pazarlık",
+    "komedi",
+    "keşfet"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "B3.mp4",
+   "part": 3,
+   "saat": "21:30",
+   "sure_sn": 38.8,
+   "tiktok_baslik": "Manavım kendi tabelasını ters çevirdi.",
+   "yt_baslik": "Manavım kendi tabelasını ters çevirdi. | Manavımın Pazarlık Cezası Part 3 #shorts",
+   "metin": "Manavım kendi tabelasını ters çevirdi. Sizin mahallede kuralı sadece müşteriye uygulayan esnaf var mı? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #manav #esnaf #mahalle #pazarlık #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "manav",
+    "esnaf",
+    "mahalle",
+    "pazarlık",
+    "komedi",
+    "keşfet"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

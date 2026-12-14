@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-12",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Adapa and the South Wind + Idun's Apples",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 99.6,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Anu summoned Adapa for silencing the wind 7 days",
+   "yt_baslik": "Adapa and the South Wind: Mesopotamian Myth Retold #shorts",
+   "metin": "Anu summoned Adapa for silencing the wind 7 days. The Mesopotamian myth of a priest, a broken wing and the bread of life he refused. Would you have eaten it? 👇 #mythology #mesopotamianmythology #storytime #myth #adapa",
+   "yt_etiketler": [
+    "adapa",
+    "anu",
+    "ea",
+    "mesopotamian mythology",
+    "myth"
+   ],
+   "kanca": "Anu summoned Adapa for silencing the wind 7 days.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 105.8,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Loki traded 1 goddess to a giant to save himself",
+   "yt_baslik": "Idun's Apples and Loki's Bargain: Norse Myth Retold #shorts",
+   "metin": "Loki traded 1 goddess to a giant to save himself. The Norse myth of Idun, her golden apples and a rescue by falcon cloak. Would you have kept the promise? 👇 #mythology #norsemythology #storytime #myth #loki",
+   "yt_etiketler": [
+    "loki",
+    "idun",
+    "norse mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Loki traded 1 goddess to a giant to save himself.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

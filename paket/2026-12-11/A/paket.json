@@ -1,0 +1,79 @@
+{
+ "paket_surumu": 1,
+ "surum": 1,
+ "tarih": "2026-12-11",
+ "hesap": "redditsel",
+ "hat": "A",
+ "saat": "10:30",
+ "seri": "Müdürümün Kahve Kartı",
+ "ses": "Emrullah",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "hazir": true,
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "videolar": [
+  {
+   "dosya": "A1.mp4",
+   "part": 1,
+   "saat": "10:30",
+   "sure_sn": 31.9,
+   "tiktok_baslik": "Müdürüm 3. kahveye 40 lira ceza koydu.",
+   "yt_baslik": "Müdürüm 3. kahveye 40 lira ceza koydu. | Müdürümün Kahve Kartı Part 1 #shorts",
+   "metin": "Müdürüm 3. kahveye 40 lira ceza koydu. Sizin ofiste kahve kuralı var mı? 👇\nPart 1 — devamı 11:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #işyeri #müdür #kahve #ofis #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "kahve",
+    "müdür",
+    "ofis",
+    "işyeri",
+    "komedi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 7
+  },
+  {
+   "dosya": "A2.mp4",
+   "part": 2,
+   "saat": "11:30",
+   "sure_sn": 34.5,
+   "tiktok_baslik": "Kahveyi sınırlayan müdürün kartı günde 14 fincan çekmiş.",
+   "yt_baslik": "Kahveyi sınırlayan müdürün kartı günde 14 fincan çekmiş. | Müdürümün Kahve Kartı Part 2 #shorts",
+   "metin": "Kahveyi sınırlayan müdürün kartı günde 14 fincan çekmiş. Sizce müdür ne yapmalı? 👇\nPart 2 — FİNAL 15:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #işyeri #müdür #kahve #ofis #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "kahve",
+    "müdür",
+    "ofis",
+    "işyeri",
+    "komedi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "A3.mp4",
+   "part": 3,
+   "saat": "15:30",
+   "sure_sn": 37.9,
+   "tiktok_baslik": "Müdürüm kendi kahve kuralına 9.600 lira ödedi.",
+   "yt_baslik": "Müdürüm kendi kahve kuralına 9.600 lira ödedi. | Müdürümün Kahve Kartı Part 3 #shorts",
+   "metin": "Müdürüm kendi kahve kuralına 9.600 lira ödedi. Sizin müdürünüz kendi kuralına uyar mı? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #işyeri #müdür #kahve #ofis #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "kahve",
+    "müdür",
+    "ofis",
+    "işyeri",
+    "komedi"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-14",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "bolum": "Orpheus and Eurydice + Daedalus and Icarus",
+ "videolar": [
+  {
+   "dosya": "M1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 95.5,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Hades gave Orpheus 1 rule: never look back",
+   "yt_baslik": "Orpheus and Eurydice: Greek Myth Retold #shorts",
+   "metin": "Hades gave Orpheus 1 rule: never look back. The Greek myth of a lyre, the underworld and one fateful glance. Would you have trusted her? 👇 #mythology #greekmythology #storytime #myth #orpheus",
+   "yt_etiketler": [
+    "orpheus",
+    "eurydice",
+    "greek mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Hades gave Orpheus 1 rule: never look back.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "M2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 91.0,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Daedalus gave Icarus 2 warnings before flying",
+   "yt_baslik": "Icarus and Daedalus: Greek Myth Retold #shorts",
+   "metin": "Daedalus gave Icarus 2 warnings before flying. The Greek myth of feathers, wax and a flight that went too high. Which warning would you have forgotten? 👇 #mythology #greekmythology #storytime #myth #icarus",
+   "yt_etiketler": [
+    "icarus",
+    "daedalus",
+    "greek mythology",
+    "myth",
+    "storytime"
+   ],
+   "kanca": "Daedalus gave Icarus 2 warnings before flying.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-11",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T18.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 44.7,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In 20 BC, Rome built an express courier service.",
+   "yt_baslik": "Rome's Express Post: 50 Miles a Day (20 BC) | Ancient Rome #shorts",
+   "metin": "Around 20 BC, Augustus is usually credited with starting Rome's imperial courier service. Couriers normally covered about 50 Roman miles a day; historians estimate a walker managed about 17. Would you have taken the job? 👇 #history #historyfacts #ancientrome #romanempire #augustus #romanhistory",
+   "yt_etiketler": ["cursus publicus","Roman Empire","Augustus","20 BC","history"],
+   "kanca": "In twenty B.C., Rome built an express courier service.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T19.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 44.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Around 600 BC, Rome built a drain still here today.",
+   "yt_baslik": "Cloaca Maxima: Rome's 2,500-Year-Old Drain (c. 600 BC) | Ancient Rome #shorts",
+   "metin": "Roman tradition dates the Cloaca Maxima to around 600 BC; historians disagree on when and by whom. Parts of it still lie beneath Rome today. Would you have walked through it? 👇 #history #historyfacts #rome #ancientrome #romanempire #cloacamaxima #romanhistory",
+   "yt_etiketler": ["Cloaca Maxima","Roman Empire","ancient Rome","600 BC","history"],
+   "kanca": "Around six hundred B.C., Rome built a drain that is still here today.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

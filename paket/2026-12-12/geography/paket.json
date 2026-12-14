@@ -1,0 +1,27 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-12",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4", "sira": 1, "saat": "16:00", "sure_sn": 28.7,
+   "yapay_zeka": true, "kanca_kontrol": true, "rakam_var": true, "ilk_kanit_3_5sn": true, "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Roughly 1,200 Americans live cut off by Canada.",
+   "yt_baslik": "1,200 Americans live cut off by Canada #shorts",
+   "metin": "Point Roberts, Washington: roughly 1,200 people, about 5 square miles, and a roughly 25-mile drive through Canada to reach the rest of the US. Did you know this? 👇 #geography #geofacts #maps #pointroberts #washington #canada",
+   "yt_etiketler": ["Point Roberts", "US exclave", "Canada border", "49th parallel", "geography", "map"]
+  },
+  {
+   "dosya": "G2.mp4", "sira": 2, "saat": "23:00", "sure_sn": 19.0,
+   "yapay_zeka": true, "kanca_kontrol": true, "rakam_var": true, "ilk_kanit_3_5sn": true, "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Texas is 26% bigger than France.",
+   "yt_baslik": "Texas is 26% bigger than France #shorts",
+   "metin": "Texas is about 26% bigger than mainland France: roughly 269,000 square miles against about 213,000. Did you know this? 👇 #geography #geofacts #maps #texas #france #sizecomparison",
+   "yt_etiketler": ["Texas vs France", "size comparison", "true size", "geography", "Texas", "map"]
+  }
+ ]
+}
