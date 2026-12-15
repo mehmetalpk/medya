@@ -1,0 +1,72 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-16",
+ "hesap": "story",
+ "saat": "17:00",
+ "ses": "G4Wh6MqJNTzYtuAeMqv5",
+ "hazir": true,
+ "seri": "The Stapler Fee",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "17:00",
+   "sure_sn": 73.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Stapler Fee, Part 1: $25 for a stapler",
+   "yt_baslik": "The Stapler Fee, Part 1 #shorts",
+   "metin": "Part 1/3. One borrowed stapler, one $25 office fine, and a very suspicious coffee can. Follow for part 2. #storytime #series #office #comedy #animation",
+   "yt_etiketler": [
+    "storytime",
+    "office",
+    "comedy"
+   ],
+   "kanca": "My boss fined me $25 for borrowing one stapler.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S2.mp4",
+   "sira": 2,
+   "saat": "20:00",
+   "sure_sn": 76.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Stapler Fee, Part 2: the $275 invoice",
+   "yt_baslik": "The Stapler Fee, Part 2 #shorts",
+   "metin": "Part 2/3. 11 borrowed items, $25 each, and one invoice that followed the rules exactly. Part 3 is next. #storytime #series #office #comedy #animation",
+   "yt_etiketler": [
+    "storytime",
+    "office",
+    "comedy"
+   ],
+   "kanca": "My boss borrowed 11 of my things without asking.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S3.mp4",
+   "sira": 3,
+   "saat": "23:00",
+   "sure_sn": 74.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Stapler Fee, Part 3: the vote",
+   "yt_baslik": "The Stapler Fee, Part 3 #shorts",
+   "metin": "Part 3/3, the finale. One break-room vote, one coffee can, and a shelf called Borrow Me. An original animated story. #storytime #series #office #comedy #animation",
+   "yt_etiketler": [
+    "storytime",
+    "office",
+    "comedy"
+   ],
+   "kanca": "5 coworkers voted on my boss's $25 stapler rule.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
