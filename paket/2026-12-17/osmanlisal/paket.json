@@ -1,0 +1,38 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-17",
+ "hesap": "osmanlisal",
+ "saat": "09:00",
+ "hazir": true,
+ "seri": "Hicaz Demiryolu: 1900'de başlayan bağış hattı (tek video)",
+ "ses": "QftNgZhlSOYKrYbk7WR7",
+ "ses_adi": "Emrullah",
+ "not": "Tek video. 16.12 09:00 slotu dolu (Abdülhamid 1867 seyahati); bir sonraki boş gün 17.12. Kaynaklar: TDV İslâm Ansiklopedisi (Hicaz Demiryolu), Kure Ansiklopedi; inşa kararı 1900, Medine'ye ilk tren 27 Ağustos 1908, açılış 1 Eylül 1908, Sultan'ın 50.000 liralık bağışı, iâne pulları; hat uzunluğu kaynağa göre ~1.300–1.320 km (1.464 km Hayfa kolu dahil), yolculuk ~40 gün → birkaç gün.",
+ "altyazi_v2": true,
+ "videolar": [
+  {
+   "tiktok_baslik": "1900'de Osmanlı 1.300 km'lik demiryolu başlattı 🚂",
+   "yt_baslik": "1900'de Hicaz Demiryolu başladı: Sultan'ın ilk bağışı 50.000 lira #shorts",
+   "metin": "1900'de Osmanlı, 1.300 kilometrelik Hicaz Demiryolu'nu başlattı 🚂 İlk bağışı II. Abdülhamid yaptı: 50.000 lira. 1908'de tren Medine'ye ulaştı. Sence bir demiryolu bir ülkeyi nasıl birleştirir? 👇 Takip etmeyi unutma ✅ #osmanlı #hicazdemiryolu #ikinciabdülhamid #tarih #keşfet #fyp",
+   "yt_etiketler": [
+    "hicaz demiryolu",
+    "osmanlı tarihi",
+    "ii. abdülhamid",
+    "1900",
+    "medine"
+   ],
+   "kanca": "1900'de Osmanlı, 1.300 kilometrelik bir demiryolu başlattı.",
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "part": 1,
+   "saat": "09:00",
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "sure_sn": 25.4
+  }
+ ]
+}
