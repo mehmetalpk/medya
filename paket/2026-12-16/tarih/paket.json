@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-16",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T28.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 40.47,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In 46 BC, Julius Caesar made one year 445 days long.",
+   "yt_baslik": "Caesar's 445-Day Year: The Longest Year in Roman History (46 BC) | Ancient Rome #shorts",
+   "metin": "To fix Rome's drifting 355-day calendar, Caesar added about 90 days to a single year; the new Julian calendar began in 45 BC. Which calendar fact surprises you most? 👇 #history #historyfacts #rome #ancientrome #romanempire #juliancalendar #juliuscaesar",
+   "yt_etiketler": [
+    "Julius Caesar",
+    "Julian calendar",
+    "46 BC",
+    "Roman Empire",
+    "history"
+   ],
+   "kanca": "In 46 BC, Julius Caesar made one year 445 days long.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T29.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 37.4,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Around AD 50, Rome moved water 31 miles with a 56-foot drop.",
+   "yt_baslik": "Pont du Gard: A Roman Aqueduct That Dropped 56 Feet in 31 Miles (c. AD 50) | Ancient Rome #shorts",
+   "metin": "The Nîmes aqueduct sloped just 56 feet over about 31 miles; historians disagree on the exact date of the Pont du Gard. Would you cross it? 👇 #history #historyfacts #rome #ancientrome #romanempire #pontdugard #romanengineering",
+   "yt_etiketler": [
+    "Pont du Gard",
+    "Roman aqueduct",
+    "Roman engineering",
+    "Roman Empire",
+    "history"
+   ],
+   "kanca": "Around AD 50, Rome moved water 31 miles.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
