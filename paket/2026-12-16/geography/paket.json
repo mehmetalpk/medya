@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-16",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 32.1,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Greenland is 14 times smaller than Africa.",
+   "yt_baslik": "Greenland is 14 times smaller than Africa #shorts",
+   "metin": "Greenland is about 14 times smaller than Africa, but the Mercator map stretches it. Did you know this? 👇 #geography #geofacts #maps #greenland #africa #mercator",
+   "yt_etiketler": [
+    "Greenland",
+    "Africa",
+    "Mercator projection",
+    "true size",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 34.6,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Bolivia lost its coast 140+ years ago. It still has a navy.",
+   "yt_baslik": "Bolivia has no coast but has a navy #shorts",
+   "metin": "Bolivia lost its coast in 1884, yet its navy of roughly 5,000 people patrols rivers and Lake Titicaca. Did you know this? 👇 #geography #geofacts #maps #bolivia #landlocked #titicaca",
+   "yt_etiketler": [
+    "Bolivia",
+    "landlocked",
+    "navy",
+    "Lake Titicaca",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}
