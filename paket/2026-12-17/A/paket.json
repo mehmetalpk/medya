@@ -1,0 +1,79 @@
+{
+  "paket_surumu": 1,
+  "surum": 1,
+  "tarih": "2026-12-17",
+  "hesap": "redditsel",
+  "hat": "A",
+  "saat": "10:30",
+  "seri": "Müdürümün Ceket Cezası",
+  "ses": "İrem",
+  "kaynak": "özgün",
+  "stil": "01_duz_vektor_plus",
+  "tr_fix": true,
+  "altyazi_v2": true,
+  "guvenli_bolge": true,
+  "hazir": true,
+  "videolar": [
+    {
+      "dosya": "A1.mp4",
+      "part": 1,
+      "saat": "10:30",
+      "sure_sn": 34.1,
+      "tiktok_baslik": "Müdürüm erken ceket giyene 50 lira ceza koydu.",
+      "yt_baslik": "Müdürüm erken ceket giyene 50 lira ceza koydu. | Müdürümün Ceket Cezası Part 1 #shorts",
+      "metin": "Müdürüm erken ceket giyene 50 lira ceza koydu.\nSizin müdürünüz de kendi koyduğu kurala uyuyor mu? 👇\nPart 1 — devamı 11:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #işyeri #müdür #mesai #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "müdür",
+        "mesai",
+        "iş yeri",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": true,
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true,
+      "kanca_kelime": 8
+    },
+    {
+      "dosya": "A2.mp4",
+      "part": 2,
+      "saat": "11:30",
+      "sure_sn": 37.4,
+      "tiktok_baslik": "Ceket cezası koyan müdürüm 17:38'de montuyla asansördeydi.",
+      "yt_baslik": "Ceket cezası koyan müdürüm 17:38'de montuyla asansördeydi. | Müdürümün Ceket Cezası Part 2 #shorts",
+      "metin": "Ceket cezası koyan müdürüm 17:38'de montuyla asansördeydi.\nSizin iş yerinde mesai bitince hemen çıkabilen var mı? 👇\nPart 2 — FİNAL 15:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #işyeri #müdür #mesai #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "müdür",
+        "mesai",
+        "iş yeri",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": true,
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true
+    },
+    {
+      "dosya": "A3.mp4",
+      "part": 3,
+      "saat": "15:30",
+      "sure_sn": 32.9,
+      "tiktok_baslik": "Saat tam 18:00'de 14 kişi ceketini giydi.",
+      "yt_baslik": "Saat tam 18:00'de 14 kişi ceketini giydi. | Müdürümün Ceket Cezası Part 3 #shorts",
+      "metin": "Saat tam 18:00'de 14 kişi ceketini giydi.\nSizin iş yerinde mesai gerçekten saatinde biter mi? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #işyeri #müdür #mesai #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "müdür",
+        "mesai",
+        "iş yeri",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": true,
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true
+    }
+  ]
+}
