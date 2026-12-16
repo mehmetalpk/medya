@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-17",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 28.5,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Angola has 2 pieces, split by a strip of Congo.",
+   "yt_baslik": "Angola is split in 2 by Congo #shorts",
+   "metin": "Angola is split into 2 pieces by a strip of Congo, and Cabinda is its exclave. Did you know this? 👇 #geography #geofacts #maps #angola #cabinda #exclave",
+   "yt_etiketler": [
+    "Angola",
+    "Cabinda",
+    "exclave",
+    "Congo",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 22.6,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "The US-Canada border is about 5,500 miles long.",
+   "yt_baslik": "US-Canada border is 5,525 miles long #shorts",
+   "metin": "The US-Canada border is about 5,525 miles long, including water, the longest between any 2 countries. Did you know this? 👇 #geography #geofacts #maps #usa #canada #border",
+   "yt_etiketler": [
+    "US Canada border",
+    "longest border",
+    "Alaska",
+    "Great Lakes",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}
