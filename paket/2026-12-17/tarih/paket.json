@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-17",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T30.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 37.27,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 117, Rome ruled about 5 million square kilometers.",
+   "yt_baslik": "Rome at Its Largest: 5 Million km² Under Trajan (AD 117) | Ancient Rome #shorts",
+   "metin": "Under Emperor Trajan in AD 117, Rome reached its greatest size, about 5 million km²; historians estimate 50–70 million people lived inside and disagree on the exact number. Where would you have wanted to live? 👇 #history #historyfacts #rome #ancientrome #romanempire #trajan #romanhistory",
+   "yt_etiketler": [
+    "Trajan",
+    "Roman Empire",
+    "AD 117",
+    "Roman history",
+    "history"
+   ],
+   "kanca": "In AD 117, Rome ruled about 5 million square kilometers.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T31.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 35.85,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Around AD 100, Rome's racetrack could seat about 150,000 people.",
+   "yt_baslik": "Circus Maximus: Rome's Racetrack for About 150,000 Fans (c. AD 100) | Ancient Rome #shorts",
+   "metin": "Rome's Circus Maximus ran about 620 meters long; Pliny claimed 250,000 seats, modern historians estimate about 150,000 and disagree. Would you have picked red, white, blue, or green? 👇 #history #historyfacts #rome #ancientrome #romanempire #circusmaximus #chariotracing",
+   "yt_etiketler": [
+    "Circus Maximus",
+    "Roman chariot racing",
+    "Roman Empire",
+    "Ancient Rome",
+    "history"
+   ],
+   "kanca": "Around AD 100, Rome's racetrack could seat about 150,000 people.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
