@@ -1,0 +1,82 @@
+{
+  "paket_surumu": 1,
+  "surum": 1,
+  "tarih": "2026-12-18",
+  "hesap": "redditsel",
+  "hat": "B",
+  "saat": "16:30",
+  "seri": "Eltimin Şarj Cezası",
+  "ses": "İrem",
+  "kaynak": "özgün",
+  "stil": "01_duz_vektor_plus",
+  "tr_fix": true,
+  "altyazi_v2": true,
+  "guvenli_bolge": true,
+  "hazir": true,
+  "videolar": [
+    {
+      "dosya": "B1.mp4",
+      "sira": 1,
+      "part": 1,
+      "saat": "16:30",
+      "sure_sn": 37.5,
+      "tiktok_baslik": "Eltim telefon şarj edene 20 lira ceza koydu.",
+      "yt_baslik": "Eltim telefon şarj edene 20 lira ceza koydu. | Eltimin Şarj Cezası Part 1 #shorts",
+      "metin": "Eltim telefon şarj edene 20 lira ceza koydu.\nSizin ailede de her şeyin hesabını tutan biri var mı? 👇\nPart 1 — devamı 17:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #elti #aile #şarj #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "elti",
+        "aile",
+        "şarj",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": true,
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true,
+      "kanca_kelime": 8
+    },
+    {
+      "dosya": "B2.mp4",
+      "sira": 2,
+      "part": 2,
+      "saat": "17:30",
+      "sure_sn": 38.2,
+      "tiktok_baslik": "Şarj cezası koyan eltimin scooterı, benim prizimdeydi.",
+      "yt_baslik": "Şarj cezası koyan eltimin scooterı, benim prizimdeydi. | Eltimin Şarj Cezası Part 2 #shorts",
+      "metin": "Şarj cezası koyan eltimin scooterı, benim prizimdeydi.\nSence kim haklı? 👇\nPart 2 — FİNAL 21:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #elti #aile #şarj #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "elti",
+        "aile",
+        "şarj",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": "P1 için gerekli; bu partta ekranda rakam yok",
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true
+    },
+    {
+      "dosya": "B3.mp4",
+      "sira": 3,
+      "part": 3,
+      "saat": "21:30",
+      "sure_sn": 37.6,
+      "tiktok_baslik": "Bütün aile bir kabloyla, eltimin kapısına çıktı.",
+      "yt_baslik": "Bütün aile bir kabloyla, eltimin kapısına çıktı. | Eltimin Şarj Cezası Part 3 #shorts",
+      "metin": "Bütün aile bir kabloyla, eltimin kapısına çıktı.\nSizin ailede her şeyin hesabını tutan kim? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #elti #aile #şarj #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "elti",
+        "aile",
+        "şarj",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": "P1 için gerekli; bu partta ekranda rakam yok",
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true
+    }
+  ]
+}

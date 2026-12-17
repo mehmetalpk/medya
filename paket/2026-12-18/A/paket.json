@@ -1,0 +1,82 @@
+{
+  "paket_surumu": 1,
+  "surum": 1,
+  "tarih": "2026-12-18",
+  "hesap": "redditsel",
+  "hat": "A",
+  "saat": "10:30",
+  "seri": "Taksicimin Kapı Cezası",
+  "ses": "Emrullah",
+  "kaynak": "özgün",
+  "stil": "01_duz_vektor_plus",
+  "tr_fix": true,
+  "altyazi_v2": true,
+  "guvenli_bolge": true,
+  "hazir": true,
+  "videolar": [
+    {
+      "dosya": "A1.mp4",
+      "sira": 1,
+      "part": 1,
+      "saat": "10:30",
+      "sure_sn": 42.2,
+      "tiktok_baslik": "Taksicim kapıyı çarpana 50 lira ceza koydu.",
+      "yt_baslik": "Taksicim kapıyı çarpana 50 lira ceza koydu. | Taksicimin Kapı Cezası Part 1 #shorts",
+      "metin": "Taksicim kapıyı çarpana 50 lira ceza koydu.\nSizin taksici ya da servis şoförünüz de kendi koyduğu kurala uyuyor mu? 👇\nPart 1 — devamı 11:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #taksi #şoför #anne #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "taksi",
+        "şoför",
+        "anne",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": true,
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true,
+      "kanca_kelime": 7
+    },
+    {
+      "dosya": "A2.mp4",
+      "sira": 2,
+      "part": 2,
+      "saat": "11:30",
+      "sure_sn": 35.0,
+      "tiktok_baslik": "Kapı çarpana ceza koyan taksici, 9 kez kapı çarptı.",
+      "yt_baslik": "Kapı çarpana ceza koyan taksici, 9 kez kapı çarptı. | Taksicimin Kapı Cezası Part 2 #shorts",
+      "metin": "Kapı çarpana ceza koyan taksici, 9 kez kapı çarptı.\nSizin arabada kapıyı en çok kim çarpıyor? 👇\nPart 2 — FİNAL 15:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #taksi #şoför #anne #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "taksi",
+        "şoför",
+        "anne",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": true,
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true
+    },
+    {
+      "dosya": "A3.mp4",
+      "sira": 3,
+      "part": 3,
+      "saat": "15:30",
+      "sure_sn": 39.6,
+      "tiktok_baslik": "Taksicinin oyuncak köpeği, bütün durağa onu gösterdi.",
+      "yt_baslik": "Taksicinin oyuncak köpeği, bütün durağa onu gösterdi. | Taksicimin Kapı Cezası Part 3 #shorts",
+      "metin": "Taksicinin oyuncak köpeği, bütün durağa onu gösterdi.\nSizin arabada kapıyı çarpınca en çok kim kızar? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #taksi #şoför #anne #komedi #keşfet #fyp",
+      "yt_etiketler": [
+        "taksi",
+        "şoför",
+        "anne",
+        "komedi",
+        "hikaye"
+      ],
+      "kanca_kontrol": true,
+      "rakam_var": "P1 için gerekli; bu partta ekranda rakam yok",
+      "ilk_kanit_3_5sn": true,
+      "vaat_gövdede_tutuyor": true
+    }
+  ]
+}
