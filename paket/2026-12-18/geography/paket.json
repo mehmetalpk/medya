@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-18",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 33.6,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "1 US state is both the westernmost and easternmost.",
+   "yt_baslik": "1 US state is westernmost AND easternmost #shorts",
+   "metin": "Alaska's Aleutian Islands cross the 180th meridian, so by longitude it holds both the westernmost and easternmost points of the US. Did you know this? 👇 #geography #geofacts #maps #alaska #usa #aleutians",
+   "yt_etiketler": [
+    "Alaska",
+    "Aleutian Islands",
+    "180th meridian",
+    "easternmost",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 28.2,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Nepal's clock is 5 hours 45 minutes ahead of UTC.",
+   "yt_baslik": "Nepal is 15 minutes ahead of India #shorts",
+   "metin": "Nepal uses UTC+5:45, 15 minutes ahead of India's UTC+5:30, with no daylight saving time. Did you know this? 👇 #geography #geofacts #maps #nepal #timezone #india",
+   "yt_etiketler": [
+    "Nepal",
+    "time zone",
+    "UTC+5:45",
+    "India",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}
