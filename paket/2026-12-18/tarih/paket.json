@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-18",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T32.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 43.98,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 113, Rome carved a 190-meter war story.",
+   "yt_baslik": "Trajan's Column: 190-Meter Story Carved in AD 113 | Ancient Rome #shorts",
+   "metin": "Trajan's Column in Rome was dedicated in AD 113; its carved band runs about 190 meters and winds around the shaft 23 times, and historians count about 2,600 figures but disagree on the exact total. What scene would you look for first? 👇 #history #historyfacts #rome #ancientrome #romanempire #trajan #romanhistory",
+   "yt_etiketler": [
+    "Trajan's Column",
+    "Roman Empire",
+    "AD 113",
+    "Ancient Rome",
+    "history"
+   ],
+   "kanca": "In AD 113, Rome carved a 190-meter war story.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T33.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 36.08,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Around 20 BC, Augustus launched mail moving about 50 miles a day.",
+   "yt_baslik": "Rome's Mail System: About 50 Miles a Day (c. 20 BC) | Ancient Rome #shorts",
+   "metin": "Around 20 BC, Augustus is usually credited with starting Rome's imperial post; historians estimate about 50 Roman miles a day and disagree on station spacing. Would you have trusted a rider with your message? 👇 #history #historyfacts #rome #ancientrome #romanempire #augustus #romanroads",
+   "yt_etiketler": [
+    "Cursus publicus",
+    "Augustus",
+    "Roman Empire",
+    "Ancient Rome",
+    "history"
+   ],
+   "kanca": "Around 20 BC, Augustus launched mail moving about 50 miles a day.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
