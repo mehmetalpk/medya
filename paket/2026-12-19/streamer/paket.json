@@ -1,0 +1,33 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-19",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 16 of 30",
+ "not": "Dal: A (oylar/streamer.json yok, varsayılan). Day 15 A: Mochi names every boss. Hareket v2: medya/kit/jay'den; güvenli bölge için cam() wide/jay odak y yaması çalışma kopyasında.",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 60.7,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 16 of 30. My cat named 3 bosses in 1 stream.",
+   "yt_baslik": "Day 16 of 30: my cat named 3 bosses in 1 stream #shorts",
+   "metin": "Day 16 of 30. My cat named 3 bosses in 1 stream, and viewers went from 1,100 to 1,900. Sir Fluff, Captain Toebean and Lord Zoomies all fell. What should Jay do on Day 17? Comment A or B 👇 A: Mochi picks my game settings. B: I invite a stranger to co-op. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": [
+    "pixel art",
+    "streamer",
+    "story",
+    "gaming series"
+   ]
+  }
+ ]
+}
