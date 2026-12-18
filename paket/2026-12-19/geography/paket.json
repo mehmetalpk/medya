@@ -1,0 +1,57 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-19",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 27.1,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "About 22 pieces of Belgium sit inside the Netherlands.",
+   "yt_baslik": "22 Belgian enclaves inside the Netherlands #shorts",
+   "metin": "The Belgian-Dutch town of Baarle is a tangle of about 22 Belgian pieces and 7 Dutch patches, and in places the border even runs through a house. Did you know this? 👇 #geography #geofacts #maps #belgium #netherlands #baarle",
+   "yt_etiketler": [
+    "Baarle-Hertog",
+    "Baarle-Nassau",
+    "enclave",
+    "Belgium",
+    "Netherlands",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 26.7,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Russia has 11 time zones.",
+   "yt_baslik": "Russia has 11 time zones #shorts",
+   "metin": "Russia has 11 time zones, from UTC+2 in Kaliningrad to UTC+12 in Kamchatka, a 10-hour gap inside one country. Did you know this? 👇 #geography #geofacts #maps #russia #timezone #kamchatka",
+   "yt_etiketler": [
+    "Russia",
+    "time zones",
+    "Kaliningrad",
+    "Kamchatka",
+    "UTC",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}
