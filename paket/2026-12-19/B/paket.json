@@ -1,0 +1,79 @@
+{
+ "paket_surumu": 1,
+ "surum": 1,
+ "tarih": "2026-12-19",
+ "hesap": "redditsel",
+ "hat": "B",
+ "saat": "16:30",
+ "seri": "Kaynanamın Yarım Çay Cezası",
+ "ses": "İrem",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "hazir": true,
+ "videolar": [
+  {
+   "dosya": "B1.mp4",
+   "part": 1,
+   "saat": "16:30",
+   "sure_sn": 39.9,
+   "tiktok_baslik": "Kaynanam çayı yarım bırakana 10 lira ceza koydu.",
+   "yt_baslik": "Kaynanam çayı yarım bırakana 10 lira ceza koydu. | Kaynanamın Yarım Çay Cezası Part 1 #shorts",
+   "metin": "Kaynanam çayı yarım bırakana 10 lira ceza koydu.\nSizin evde çayı en çok kim yarım bırakır? 👇\nPart 1 — devamı 17:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #kaynana #gelin #çay #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "kaynana",
+    "gelin",
+    "çay",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 7
+  },
+  {
+   "dosya": "B2.mp4",
+   "part": 2,
+   "saat": "17:30",
+   "sure_sn": 34.2,
+   "tiktok_baslik": "Çay cezası koyan kaynanam, bir günde 12 bardağı yarım bıraktı.",
+   "yt_baslik": "Kaynanamın Yarım Çay Cezası Part 2 #shorts",
+   "metin": "Çay cezası koyan kaynanam, bir günde 12 bardağı yarım bıraktı.\nSizce Sevim Hanım finalde ne yapacak? 👇\nPart 2 — FİNAL 21:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #kaynana #gelin #çay #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "kaynana",
+    "gelin",
+    "çay",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "B3.mp4",
+   "part": 3,
+   "saat": "21:30",
+   "sure_sn": 38.3,
+   "tiktok_baslik": "Bütün akrabaların önünde kaynanamın 12 yarım bardağı sayıldı.",
+   "yt_baslik": "Kaynanamın Yarım Çay Cezası Part 3 #shorts",
+   "metin": "Bütün akrabaların önünde kaynanamın 12 yarım bardağı sayıldı.\nSizin evde çayı en çok kim yarım bırakır? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #kaynana #gelin #çay #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "kaynana",
+    "gelin",
+    "çay",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

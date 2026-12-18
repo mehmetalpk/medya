@@ -1,0 +1,79 @@
+{
+ "paket_surumu": 1,
+ "surum": 1,
+ "tarih": "2026-12-19",
+ "hesap": "redditsel",
+ "hat": "A",
+ "saat": "10:30",
+ "seri": "Fırıncımın Ekmek Cezası",
+ "ses": "Emrullah",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "hazir": true,
+ "videolar": [
+  {
+   "dosya": "A1.mp4",
+   "part": 1,
+   "saat": "10:30",
+   "sure_sn": 42.1,
+   "tiktok_baslik": "Fırıncım ekmeği sıkana 10 lira ceza koydu.",
+   "yt_baslik": "Fırıncım ekmeği sıkana 10 lira ceza koydu. | Fırıncımın Ekmek Cezası Part 1 #shorts",
+   "metin": "Fırıncım ekmeği sıkana 10 lira ceza koydu.\nSizin fırıncınız ekmeğe dokunanı da cezalandırır mı? 👇\nPart 1 — devamı 11:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #fırın #ekmek #esnaf #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "fırın",
+    "ekmek",
+    "komedi",
+    "esnaf",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 7
+  },
+  {
+   "dosya": "A2.mp4",
+   "part": 2,
+   "saat": "11:30",
+   "sure_sn": 37.0,
+   "tiktok_baslik": "Ekmeğe dokunana ceza koyan fırıncım, bir sabahta 23 ekmek sıktı.",
+   "yt_baslik": "Fırıncımın Ekmek Cezası Part 2 #shorts",
+   "metin": "Ekmeğe dokunana ceza koyan fırıncım, bir sabahta 23 ekmek sıktı.\nSizce Cemal Usta kaç ekmek daha sıkar? 👇\nPart 2 — FİNAL 15:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #fırın #ekmek #esnaf #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "fırın",
+    "ekmek",
+    "komedi",
+    "esnaf",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "A3.mp4",
+   "part": 3,
+   "saat": "15:30",
+   "sure_sn": 38.6,
+   "tiktok_baslik": "Ekmek sıkana ceza koyan fırıncı, 23 çentikle yakalandı.",
+   "yt_baslik": "Ekmek sıkana ceza koyan fırıncı, 23 çentikle yakalandı. | Fırıncımın Ekmek Cezası Part 3 #shorts",
+   "metin": "Ekmek sıkana ceza koyan fırıncı, 23 çentikle yakalandı.\nSizin fırıncınız ekmeği sıkmadan verir mi? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #fırın #ekmek #esnaf #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "fırın",
+    "ekmek",
+    "komedi",
+    "esnaf",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
