@@ -1,0 +1,80 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-20",
+ "hesap": "redditsel",
+ "hat": "A",
+ "saat": "10:30",
+ "hazir": true,
+ "seri": "Dönercimin Telefon Cezası",
+ "ses": "QftNgZhlSOYKrYbk7WR7",
+ "ses_adi": "Emrullah",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "videolar": [
+  {
+   "dosya": "A1.mp4",
+   "part": 1,
+   "saat": "10:30",
+   "sure_sn": 36.3,
+   "tiktok_baslik": "Dönercim telefonla konuşana 10 lira ceza koydu.",
+   "yt_baslik": "Dönercim telefonla konuşana 10 lira ceza koydu. | Dönercimin Telefon Cezası Part 1 #shorts",
+   "metin": "Dönercim telefonla konuşana 10 lira ceza koydu. Sizin esnafınız sipariş alırken telefonla konuşur mu? 👇\nPart 2 — devamı 11:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #döner #esnaf #telefon #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "döner",
+    "esnaf",
+    "telefon cezası",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 7
+  },
+  {
+   "dosya": "A2.mp4",
+   "part": 2,
+   "saat": "11:30",
+   "sure_sn": 36.8,
+   "tiktok_baslik": "Telefon cezası koyan dönercim bir öğlede 14 kez konuştu.",
+   "yt_baslik": "Telefon cezası koyan dönercim bir öğlede 14 kez konuştu. | Dönercimin Telefon Cezası Part 2 #shorts",
+   "metin": "Telefon cezası koyan dönercim bir öğlede 14 kez konuştu. Sizin esnafınız sipariş alırken telefonla konuşur mu? 👇\nPart 3 — FİNAL 15:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #döner #esnaf #telefon #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "döner",
+    "esnaf",
+    "telefon cezası",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "A3.mp4",
+   "part": 3,
+   "saat": "15:30",
+   "sure_sn": 38.8,
+   "tiktok_baslik": "Dönercimin kulaklığı, kendi ceza tabelasının altında çaldı.",
+   "yt_baslik": "Dönercimin kulaklığı, kendi ceza tabelasının altın | Dönercimin Telefon Cezası P3 #shorts",
+   "metin": "Dönercimin kulaklığı, kendi ceza tabelasının altında çaldı. Sizin esnafınız sipariş alırken telefonla konuşur mu? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #döner #esnaf #telefon #komedi #keşfet #fyp\nBaşından geçen bir olay mı var? DM'den ya da yorumlara yaz, bir sonraki seride çizelim 🎬",
+   "yt_etiketler": [
+    "döner",
+    "esnaf",
+    "telefon cezası",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
