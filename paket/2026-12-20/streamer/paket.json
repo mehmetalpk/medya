@@ -1,0 +1,28 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-20",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 17 of 30",
+ "not": "Dal: A (oylar/streamer.json yok, varsayilan). Day 16 A: Mochi picks my game settings. Hareket v2: medya/kit/jay'den; guvenli bolge icin cam() jay odak y yamasi calisma kopyasinda.",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 68.2,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 17 of 30. My cat picked my 3 game settings.",
+   "yt_baslik": "Day 17 of 30: my cat picked my 3 game settings #shorts",
+   "metin": "Day 17 of 30. My cat picked my 3 game settings: 2x boss speed, 1 life, no sound. I lost round 1 in 12 seconds, then won round 2 and viewers hit 2,600. What should Jay do on Day 18? Comment A or B 👇 A: Mochi picks my stream title. B: I play 1 round with my eyes closed. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": ["pixel art", "streamer", "story", "gaming series"]
+  }
+ ]
+}
