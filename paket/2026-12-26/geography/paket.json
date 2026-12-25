@@ -1,0 +1,56 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-26",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 37.1,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "China spans about 5 time zones, but uses just 1.",
+   "yt_baslik": "China spans about 5 time zones but uses just 1 #shorts",
+   "metin": "China uses one official time zone, UTC+8, even though it spans roughly 5 geographic time zones. Shanghai and Kashgar are about 45 degrees of longitude apart, roughly 3 hours of sun time. The lower 48 US states use 4. Did you know this? 👇 #geography #geofacts #maps #china #timezones",
+   "yt_etiketler": [
+    "China",
+    "time zones",
+    "Beijing time",
+    "UTC+8",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 33.0,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Russia and Alaska are just 2.4 miles apart.",
+   "yt_baslik": "Russia and Alaska are just 2.4 miles apart #shorts",
+   "metin": "Little Diomede (US) and Big Diomede (Russia) sit roughly 2.4 miles (3.8 km) apart in the Bering Strait, with the International Date Line between them: about 21 hours of time difference in winter. About 80 people live on Little Diomede. Did you know this? 👇 #geography #geofacts #maps #alaska #diomede",
+   "yt_etiketler": [
+    "Diomede Islands",
+    "Alaska",
+    "Russia",
+    "Bering Strait",
+    "date line",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}
