@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-26",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T48.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 45.51,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 113, Rome carved 155 scenes in stone.",
+   "yt_baslik": "Trajan's Column: 155 Scenes in Stone (AD 113) | Ancient Rome #shorts",
+   "metin": "In AD 113, Rome dedicated Trajan's Column, a carved spiral of about 155 scenes. Historians count over 2,500 figures, though counts vary. Would you have looked up? 👇 #history #historyfacts #rome #ancientrome #romanempire #trajan #column",
+   "yt_etiketler": [
+    "Trajan's Column",
+    "Trajan",
+    "Ancient Rome",
+    "Dacian Wars",
+    "history"
+   ],
+   "kanca": "In AD 113, Rome carved 155 scenes in stone.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T49.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 42.38,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 122, Rome began a 73-mile wall.",
+   "yt_baslik": "Hadrian's Wall: Rome's 73-Mile Frontier (AD 122) | Ancient Rome #shorts",
+   "metin": "In AD 122, Rome began Hadrian's Wall across northern Britain: about 73 miles, or 80 Roman miles. Historians disagree on its purpose. Where would you have stood watch? 👇 #history #historyfacts #rome #ancientrome #romanempire #hadrianswall #britain",
+   "yt_etiketler": [
+    "Hadrian's Wall",
+    "Hadrian",
+    "Ancient Rome",
+    "Roman Britain",
+    "history"
+   ],
+   "kanca": "In AD 122, Rome began a 73-mile wall.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}
