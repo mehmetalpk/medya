@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-24",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 33.4,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Kazakhstan is almost 4 times the size of Texas, with no ocean coast.",
+   "yt_baslik": "Kazakhstan is almost 4 times the size of Texas #shorts",
+   "metin": "Kazakhstan covers about 2.72 million sq km (1.05 million sq mi) vs Texas at about 0.70 million sq km (269,000 sq mi), roughly 3.9x. It is the largest landlocked country; the Caspian Sea is enclosed. Did you know this? 👇 #geography #geofacts #maps #kazakhstan #texas #landlocked",
+   "yt_etiketler": [
+    "Kazakhstan",
+    "Texas",
+    "landlocked",
+    "size comparison",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 30.4,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Around 1,500 people live in a Spanish town inside France.",
+   "yt_baslik": "Around 1,500 people live in a Spanish town inside France #shorts",
+   "metin": "Llívia is a Spanish exclave of about 12.9 sq km (5 sq mi) in the Pyrenees, completely surrounded by France, with roughly a mile of French land between it and the rest of Spain. Did you know this? 👇 #geography #geofacts #maps #llivia #exclave #spain #france",
+   "yt_etiketler": [
+    "Llívia",
+    "exclave",
+    "Spain",
+    "France",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}

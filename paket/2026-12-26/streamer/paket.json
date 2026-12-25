@@ -1,0 +1,28 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-26",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 23 of 30",
+ "not": "Dal: A (oylar/streamer.json yok, varsayılan). Day 22 A: I play 1 round with my screen upside down. Hareket v2: medya/kit/jay'den; güvenli bölge için 'jay' kadrajı y yaması (cy 330→235) çalışma kopyasında.",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 63.3,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 23 of 30. I played 1 round with my screen upside down.",
+   "yt_baslik": "Day 23 of 30: I played 1 round with my screen upside down #shorts",
+   "metin": "Day 23 of 30. I played 1 round with my screen upside down. Viewers went from 7,300 to 8,900. The boss was named Sir Topsy and fell on round 3. What should Jay do on Day 24? Comment A or B 👇 A: Chat names my next boss. B: I play 1 round with no sound. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": ["pixel art", "streamer", "story", "gaming series"]
+  }
+ ]
+}

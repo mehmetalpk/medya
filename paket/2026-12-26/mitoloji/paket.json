@@ -1,0 +1,50 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-26",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 100.3,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Thor wore a wedding veil for 1 hammer. #mythology",
+   "yt_baslik": "Thor wore a wedding veil for 1 hammer #shorts",
+   "metin": "Thor wore a wedding veil for 1 hammer. The Norse Thor and Mjolnir myth, told by Ember. AI-generated video. #mythology #norsemythology #thor #storytime",
+   "yt_etiketler": [
+    "mythology",
+    "Thor",
+    "Norse myth"
+   ],
+   "kanca": "Thor wore a wedding veil for 1 hammer.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 97.7,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Inanna lost something at each of 7 gates. #mythology",
+   "yt_baslik": "Inanna lost something at each of 7 gates #shorts",
+   "metin": "Inanna lost something at each of 7 gates. The Mesopotamian Inanna myth, told by Ember. AI-generated video. #mythology #mesopotamia #inanna #storytime",
+   "yt_etiketler": [
+    "mythology",
+    "Inanna",
+    "Mesopotamian myth"
+   ],
+   "kanca": "Inanna lost something at each of 7 gates.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

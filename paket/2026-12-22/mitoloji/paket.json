@@ -1,0 +1,50 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-22",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 93.8,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Hades sentenced Sisyphus to 1 boulder forever. #mythology",
+   "yt_baslik": "Hades sentenced Sisyphus to 1 boulder forever #shorts",
+   "metin": "Hades sentenced Sisyphus to 1 boulder forever. The Greek myth of Sisyphus, told by Ember. AI-generated video. #mythology #greekmythology #sisyphus #storytime",
+   "yt_etiketler": [
+    "mythology",
+    "Sisyphus",
+    "Greek myth"
+   ],
+   "kanca": "Hades sentenced Sisyphus to 1 boulder, forever.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 91.9,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Zeus chained Prometheus for stealing 1 flame. #mythology",
+   "yt_baslik": "Zeus chained Prometheus for stealing 1 flame #shorts",
+   "metin": "Zeus chained Prometheus for stealing 1 flame. The Greek myth of Prometheus, told by Ember. AI-generated video. #mythology #greekmythology #prometheus #storytime",
+   "yt_etiketler": [
+    "mythology",
+    "Prometheus",
+    "Greek myth"
+   ],
+   "kanca": "Zeus chained Prometheus for stealing 1 flame.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

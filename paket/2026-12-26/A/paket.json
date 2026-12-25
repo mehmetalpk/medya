@@ -1,0 +1,83 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-26",
+ "hesap": "redditsel",
+ "hat": "A",
+ "saat": "10:30",
+ "hazir": true,
+ "seri": "Arkadaşımın Çay Defteri",
+ "ses": "QftNgZhlSOYKrYbk7WR7",
+ "ses_adi": "Emrullah",
+ "kaynak": "özgün",
+ "stil": "01_duz_vektor_plus",
+ "tr_fix": true,
+ "altyazi_v2": true,
+ "guvenli_bolge": true,
+ "videolar": [
+  {
+   "dosya": "A1.mp4",
+   "part": 1,
+   "saat": "10:30",
+   "sure_sn": 32.4,
+   "tiktok_baslik": "Arkadaşım ısmarladığı 37 çayın faturasını bana kesti.",
+   "yt_baslik": "Arkadaşım ısmarladığı 37 çayın faturasını bana kesti. | Arkadaşımın Çay Defteri Part 1 #shorts",
+   "metin": "Arkadaşım ısmarladığı 37 çayın faturasını bana kesti. Sizin arkadaş grubunda her şeyi hesaba yazan biri var mı? 👇\nPart 2 — devamı 11:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #arkadaş #hesap #çay #yılbaşı #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "arkadaş",
+    "hesap",
+    "çay",
+    "yılbaşı",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "kanca_kelime": 7
+  },
+  {
+   "dosya": "A2.mp4",
+   "part": 2,
+   "saat": "11:30",
+   "sure_sn": 33.6,
+   "tiktok_baslik": "Arkadaşım kendi fiyatıyla bana 4.500 lira borçlandı.",
+   "yt_baslik": "Arkadaşım kendi fiyatıyla bana 4.500 lira borçlandı. | Arkadaşımın Çay Defteri Part 2 #shorts",
+   "metin": "Arkadaşım kendi fiyatıyla bana 4.500 lira borçlandı. Sizin arkadaş grubunda her şeyi hesaba yazan biri var mı? 👇\nPart 3 — FİNAL 15:30'da 👀\nTakip etmeyi unutma ✅\n#hikaye #arkadaş #hesap #çay #yılbaşı #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "arkadaş",
+    "hesap",
+    "çay",
+    "yılbaşı",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "A3.mp4",
+   "part": 3,
+   "saat": "15:30",
+   "sure_sn": 37.5,
+   "tiktok_baslik": "Dört arkadaş yılbaşı sofrasında aynı kişiye fatura kesti.",
+   "yt_baslik": "Dört arkadaş yılbaşı sofrasında aynı kişiye fatura kesti. | Arkadaşımın Çay Defteri Part 3 #shorts",
+   "metin": "Dört arkadaş yılbaşı sofrasında aynı kişiye fatura kesti. Sizin arkadaş grubunda her şeyi hesaba yazan biri var mı? 👇\nPart 3 — FİNAL\nTakip etmeyi unutma ✅\n#hikaye #arkadaş #hesap #çay #yılbaşı #komedi #keşfet #fyp",
+   "yt_etiketler": [
+    "arkadaş",
+    "hesap",
+    "çay",
+    "yılbaşı",
+    "komedi",
+    "hikaye"
+   ],
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-24",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 21 of 30",
+ "not": "Dal: A (oylar/streamer.json yok, varsayılan). Day 20 A: Chat picks my snack, and I eat it live. Hareket v2: medya/kit/jay'den; güvenli bölge için 'jay' kadrajı y yaması (cy 330→235) çalışma kopyasında.",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 64.5,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 21 of 30. Chat picked my snack: 1 raw onion.",
+   "yt_baslik": "Day 21 of 30: chat picked my snack, 1 raw onion #shorts",
+   "metin": "Day 21 of 30. Chat picked my snack: 1 raw onion. Viewers started at 5,000 and peaked at 6,400. The boss was named Baron Crunch and fell on round 2. What should Jay do on Day 22? Comment A or B 👇 A: Chat picks my outfit, and I wear it live. B: I play 1 round blindfolded. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": ["pixel art", "streamer", "story", "gaming series"]
+  }
+ ]
+}

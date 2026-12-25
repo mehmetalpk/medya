@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-25",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T46.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 36.87,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Around AD 77, Pliny counted 250,000 seats in Rome.",
+   "yt_baslik": "Circus Maximus: Pliny's 250,000 Seats (c. AD 77) | Ancient Rome #shorts",
+   "metin": "Around AD 77, Pliny wrote that Rome's Circus Maximus held 250,000. Earlier, Dionysius gave 150,000. Historians disagree. Which number do you believe? 👇 #history #historyfacts #rome #ancientrome #romanempire #circusmaximus #chariot",
+   "yt_etiketler": [
+    "Circus Maximus",
+    "Pliny the Elder",
+    "Ancient Rome",
+    "chariot racing",
+    "history"
+   ],
+   "kanca": "Around AD 77, Pliny counted 250,000 seats in Rome.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T47.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 42.93,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Around AD 216, Rome opened baths for 1,600 people.",
+   "yt_baslik": "Baths of Caracalla: Seats for 1,600 Bathers (c. AD 216) | Ancient Rome #shorts",
+   "metin": "Around AD 216, Rome opened the Baths of Caracalla. A later writer described seats for 1,600 bathers; historians disagree on dates and numbers. Would you have spent a day here? 👇 #history #historyfacts #rome #ancientrome #romanempire #romanbaths #caracalla",
+   "yt_etiketler": [
+    "Baths of Caracalla",
+    "Roman baths",
+    "Olympiodorus",
+    "Ancient Rome",
+    "history"
+   ],
+   "kanca": "Around AD 216, Rome opened baths for 1,600 people.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

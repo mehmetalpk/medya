@@ -1,0 +1,72 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-25",
+ "hesap": "story",
+ "saat": "17:00",
+ "ses": "OjjbeZ9fYwwQS6wNbJCJ",
+ "hazir": true,
+ "seri": "The Lease Shelf",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "17:00",
+   "sure_sn": 78.0,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Lease Shelf, Part 1: $40 a month",
+   "yt_baslik": "The Lease Shelf, Part 1 #shorts",
+   "metin": "Part 1/3. One garage shelf, a laminated lease, and a gold star sticker. Follow for part 2. #storytime #series #comedy #family #animation",
+   "yt_etiketler": [
+    "storytime",
+    "comedy",
+    "family"
+   ],
+   "kanca": "My uncle charged me $40 rent for one garage shelf.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S2.mp4",
+   "sira": 2,
+   "saat": "20:00",
+   "sure_sn": 78.2,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Lease Shelf, Part 2: $60 in entry fees",
+   "yt_baslik": "The Lease Shelf, Part 2 #shorts",
+   "metin": "Part 2/3. Six entries, one green notebook, and twelve printed copies. Part 3 is next. #storytime #series #comedy #family #animation",
+   "yt_etiketler": [
+    "storytime",
+    "comedy",
+    "family"
+   ],
+   "kanca": "My uncle owed me $60 for touching my shelf.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S3.mp4",
+   "sira": 3,
+   "saat": "23:00",
+   "sure_sn": 90.5,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Lease Shelf, Part 3: 12 relatives",
+   "yt_baslik": "The Lease Shelf, Part 3 #shorts",
+   "metin": "Part 3/3, the Christmas finale. One rule, seven highlighted words. An original animated story. #storytime #series #comedy #family #animation",
+   "yt_etiketler": [
+    "storytime",
+    "comedy",
+    "family"
+   ],
+   "kanca": "12 relatives watched my uncle read his own lease out loud.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

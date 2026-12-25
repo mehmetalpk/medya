@@ -1,0 +1,33 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-22",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 19 of 30",
+ "not": "Dal: A (oylar/streamer.json yok, varsayılan). Day 18 A: Mochi picks my stream thumbnail. Hareket v2: medya/kit/jay'den; güvenlik bölgesi için 'jay' kadrajı y yaması çalışma kopyasında.",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 63.8,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 19 of 30. My cat picked my thumbnail from 5 photos.",
+   "yt_baslik": "Day 19 of 30: my cat picked my thumbnail from 5 photos #shorts",
+   "metin": "Day 19 of 30. My cat picked my thumbnail from 5 photos, and viewers went from 3,400 to 4,100. It was a blurry shot of my left ear. The boss was named Sir Earache and fell on round 2. What should Jay do on Day 20? Comment A or B 👇 A: I play 1 round with Mochi on my lap. B: I let chat pick my outfit. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": [
+    "pixel art",
+    "streamer",
+    "story",
+    "gaming series"
+   ]
+  }
+ ]
+}

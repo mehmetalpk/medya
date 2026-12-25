@@ -1,0 +1,72 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-22",
+ "hesap": "story",
+ "saat": "17:00",
+ "ses": "G4Wh6MqJNTzYtuAeMqv5",
+ "hazir": true,
+ "seri": "The Label War",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "17:00",
+   "sure_sn": 98.7,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Label War, Part 1: 23 groceries",
+   "yt_baslik": "The Label War, Part 1 #shorts",
+   "metin": "Part 1/3. Pink labels on yogurt, eggs and oat milk, a folder of receipts, and one very calm reply. Follow for part 2. #storytime #series #comedy #roommates #animation",
+   "yt_etiketler": [
+    "storytime",
+    "comedy",
+    "roommates"
+   ],
+   "kanca": "My roommate put her name on 23 of my groceries.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S2.mp4",
+   "sira": 2,
+   "saat": "20:00",
+   "sure_sn": 102.2,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Label War, Part 2: 17 permissions",
+   "yt_baslik": "The Label War, Part 2 #shorts",
+   "metin": "Part 2/3. One tally pad, one movie night, and a message from the landlord. Part 3 is next. #storytime #series #comedy #roommates #animation",
+   "yt_etiketler": [
+    "storytime",
+    "comedy",
+    "roommates"
+   ],
+   "kanca": "My roommate asked my permission 17 times in one day.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S3.mp4",
+   "sira": 3,
+   "saat": "23:00",
+   "sure_sn": 101.1,
+   "yapay_zeka": true,
+   "tiktok_baslik": "The Label War, Part 3: 41 receipts",
+   "yt_baslik": "The Label War, Part 3 #shorts",
+   "metin": "Part 3/3, the finale. One clipboard, three pink labels, and a jar of pickles. An original animated story. #storytime #series #comedy #roommates #animation",
+   "yt_etiketler": [
+    "storytime",
+    "comedy",
+    "roommates"
+   ],
+   "kanca": "My landlord checked 41 receipts to settle our fight.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-22",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 34.3,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Australia is roughly 95% the size of the lower 48 states.",
+   "yt_baslik": "Australia is about 95% the size of the lower 48 states #shorts",
+   "metin": "Australia's total area is about 2.97 million sq mi vs about 3.12 million for the lower 48 states, a gap of roughly 5%. Did you know this? 👇 #geography #geofacts #maps #australia #usa #sizecomparison",
+   "yt_etiketler": [
+    "Australia",
+    "lower 48",
+    "contiguous United States",
+    "size comparison",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 33.6,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Kiribati sits in all 4 hemispheres.",
+   "yt_baslik": "Kiribati sits in all 4 hemispheres #shorts",
+   "metin": "Kiribati's islands straddle both the equator and the 180th meridian, and span 3 time zones, up to UTC+14. Did you know this? 👇 #geography #geofacts #maps #kiribati #pacific #timezones",
+   "yt_etiketler": [
+    "Kiribati",
+    "hemispheres",
+    "equator",
+    "date line",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}

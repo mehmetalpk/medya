@@ -1,0 +1,50 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-25",
+ "hesap": "mitoloji",
+ "saat": "12:00",
+ "hazir": true,
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "12:00",
+   "sure_sn": 93.9,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Athena cursed Arachne for 1 tapestry. #mythology",
+   "yt_baslik": "Athena cursed Arachne for 1 tapestry #shorts",
+   "metin": "Athena cursed Arachne for 1 tapestry. The Greek myth of Arachne, told by Ember. AI-generated video. #mythology #greekmythology #arachne #storytime",
+   "yt_etiketler": [
+    "mythology",
+    "Arachne",
+    "Greek myth"
+   ],
+   "kanca": "Athena cursed Arachne for 1 tapestry.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "S2.mp4",
+   "sira": 2,
+   "saat": "19:00",
+   "sure_sn": 92.0,
+   "yapay_zeka": true,
+   "tiktok_baslik": "Apollo gave Cassandra 1 gift and 1 curse. #mythology",
+   "yt_baslik": "Apollo gave Cassandra 1 gift and 1 curse #shorts",
+   "metin": "Apollo gave Cassandra 1 gift and 1 curse. The Greek myth of Cassandra, told by Ember. AI-generated video. #mythology #greekmythology #cassandra #storytime",
+   "yt_etiketler": [
+    "mythology",
+    "Cassandra",
+    "Greek myth"
+   ],
+   "kanca": "Apollo gave Cassandra 1 gift and 1 curse.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

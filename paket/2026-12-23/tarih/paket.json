@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-23",
+ "hesap": "tarih",
+ "hazir": true,
+ "ses": "Tarih",
+ "saat": "14:00",
+ "videolar": [
+  {
+   "dosya": "T42.mp4",
+   "sira": 1,
+   "saat": "14:00",
+   "sure_sn": 50.2,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In AD 97, one man counted Rome's 9 aqueducts.",
+   "yt_baslik": "Frontinus Counts Rome's 9 Aqueducts (AD 97) | Ancient Rome #shorts",
+   "metin": "In AD 97, Emperor Nerva made Frontinus Rome's water commissioner, and he wrote a report on the city's nine aqueducts. Historians estimate the daily flow differently. Would you have wanted his job? 👇 #history #historyfacts #rome #ancientrome #romanempire #aqueduct #frontinus",
+   "yt_etiketler": [
+    "Frontinus",
+    "Roman aqueducts",
+    "Ancient Rome",
+    "Nerva",
+    "history"
+   ],
+   "kanca": "In AD 97, one man counted Rome's nine aqueducts.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  },
+  {
+   "dosya": "T43.mp4",
+   "sira": 2,
+   "saat": "21:00",
+   "sure_sn": 39.45,
+   "yapay_zeka": true,
+   "tiktok_baslik": "In 20 BC, Augustus put up a golden milestone.",
+   "yt_baslik": "The Golden Milestone: Where Rome's Roads Began (20 BC) | Ancient Rome #shorts",
+   "metin": "In 20 BC, Augustus set up the Golden Milestone in the Roman Forum as a reference point for the empire's roads. Historians disagree on what it looked like. Would you have walked up to it? 👇 #history #historyfacts #rome #ancientrome #romanempire #romanroads #augustus",
+   "yt_etiketler": [
+    "Golden Milestone",
+    "Milliarium Aureum",
+    "Roman roads",
+    "Augustus",
+    "history"
+   ],
+   "kanca": "In 20 BC, Augustus put up a golden milestone in Rome.",
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true
+  }
+ ]
+}

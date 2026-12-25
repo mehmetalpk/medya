@@ -1,0 +1,54 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-25",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 29.5,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Panama's 51-mile canal puts the Pacific east of the Atlantic.",
+   "yt_baslik": "Panama's 51-mile canal puts the Pacific east of the Atlantic #shorts",
+   "metin": "The Panama Canal is about 51 miles (82 km) long. Because Panama curves like a sideways S, the Pacific entrance sits roughly 24 miles east of the Atlantic entrance. Did you know this? 👇 #geography #geofacts #maps #panama #panamacanal",
+   "yt_etiketler": [
+    "Panama Canal",
+    "Panama",
+    "Atlantic",
+    "Pacific",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 33.6,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Canada's coastline is over 125,000 miles, enough to circle Earth 5 times.",
+   "yt_baslik": "Canada's coastline is over 125,000 miles long #shorts",
+   "metin": "Canada has the longest coastline of any country: about 202,080 km (125,567 mi) by the CIA World Factbook count, and even more by Statistics Canada's 243,042 km. Earth's equator is about 24,900 mi. Did you know this? 👇 #geography #geofacts #maps #canada #coastline",
+   "yt_etiketler": [
+    "Canada",
+    "coastline",
+    "longest coastline",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}

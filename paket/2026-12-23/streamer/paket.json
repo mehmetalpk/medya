@@ -1,0 +1,33 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-23",
+ "hesap": "streamer",
+ "saat": "15:00",
+ "hazir": true,
+ "bolum": "Day 20 of 30",
+ "not": "Dal: A (oylar/streamer.json yok, varsayılan). Day 19 A: 1 round with Mochi on my lap. Hareket v2: medya/kit/jay'den; güvenli bölge için 'jay' kadrajı y yaması çalışma kopyasında.",
+ "videolar": [
+  {
+   "dosya": "S1.mp4",
+   "sira": 1,
+   "saat": "15:00",
+   "sure_sn": 65.1,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "hareket_v2": true,
+   "tiktok_baslik": "Day 20 of 30. I played 1 round with my cat on my lap.",
+   "yt_baslik": "Day 20 of 30: I played 1 round with my cat on my lap #shorts",
+   "metin": "Day 20 of 30. I played 1 round with my cat on my lap. Viewers started at 4,100 and peaked at 5,000. The boss was named Count Purrcula and fell on round 1. What should Jay do on Day 21? Comment A or B 👇 A: Chat picks my snack, and I eat it live. B: I play 1 round blindfolded. #pixelart #streamer #storytime #gaming #series #indiegame",
+   "yt_etiketler": [
+    "pixel art",
+    "streamer",
+    "story",
+    "gaming series"
+   ]
+  }
+ ]
+}

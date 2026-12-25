@@ -1,0 +1,55 @@
+{
+ "paket_surumu": 2,
+ "surum": 1,
+ "tarih": "2026-12-23",
+ "hesap": "geography",
+ "hazir": true,
+ "ses": "Geography",
+ "saat": "16:00",
+ "videolar": [
+  {
+   "dosya": "G1.mp4",
+   "sira": 1,
+   "saat": "16:00",
+   "sure_sn": 22.7,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "Monaco is about 40% smaller than Central Park.",
+   "yt_baslik": "Monaco is 40% smaller than Central Park #shorts",
+   "metin": "Monaco covers 2.02 sq km (0.78 sq mi) vs about 3.41 sq km (1.3 sq mi) for Central Park, so roughly 59% of the park's size. Did you know this? 👇 #geography #geofacts #maps #monaco #centralpark #sizecomparison",
+   "yt_etiketler": [
+    "Monaco",
+    "Central Park",
+    "size comparison",
+    "smallest countries",
+    "geography",
+    "map"
+   ]
+  },
+  {
+   "dosya": "G2.mp4",
+   "sira": 2,
+   "saat": "23:00",
+   "sure_sn": 30.0,
+   "yapay_zeka": true,
+   "kanca_kontrol": true,
+   "rakam_var": true,
+   "ilk_kanit_3_5sn": true,
+   "vaat_gövdede_tutuyor": true,
+   "tiktok_baslik": "1,500 people live in a German town inside Switzerland.",
+   "yt_baslik": "Büsingen: a German town inside Switzerland #shorts",
+   "metin": "Büsingen am Hochrhein is a German exclave of about 7.6 sq km (2.9 sq mi), entirely surrounded by Switzerland; euros are legal tender but Swiss francs are widely used. Did you know this? 👇 #geography #geofacts #maps #busingen #exclave #switzerland",
+   "yt_etiketler": [
+    "Büsingen",
+    "exclave",
+    "Switzerland",
+    "Germany",
+    "geography",
+    "map"
+   ]
+  }
+ ]
+}
